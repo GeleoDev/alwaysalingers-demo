@@ -1,0 +1,71 @@
+/* ==========================================================================
+   Rebranding (Rework-1): los "hero" grandes de las páginas de listado
+   (Tienda, Asesorías, Eventos, Noticias, Mis cursos, Mis asesorías) pasan
+   al encabezado blanco compacto de aa-theme (.aa-pagehead).
+   ========================================================================== */
+html body .shop-hero, html body .asesorias-hero, html body .events-hero, html body .newsletter-hero, html body .my-courses-hero, html body .my-asesorias-hero {
+  background: #fff !important; border-bottom: 1px solid #e5ebf3; padding: 28px 24px 24px !important; min-height: 0 !important;
+}
+html body .shop-hero::before, html body .shop-hero::after, html body .asesorias-hero::before, html body .asesorias-hero::after, html body .events-hero::before, html body .events-hero::after, html body .newsletter-hero::before, html body .newsletter-hero::after, html body .my-courses-hero::before, html body .my-courses-hero::after, html body .my-asesorias-hero::before, html body .my-asesorias-hero::after { display: none !important; }
+html body .shop-hero-content, html body .asesorias-hero-content, html body .events-hero-content, html body .newsletter-hero-content, html body .my-courses-hero-content, html body .my-asesorias-hero-content {
+  max-width: 1240px !important; margin: 0 auto; display: flex !important; flex-direction: row !important; flex-wrap: wrap;
+  align-items: center !important; justify-content: space-between; gap: 24px !important; text-align: left !important; padding: 0 !important; min-height: 0 !important;
+}
+html body .shop-hero-text, html body .asesorias-hero-text, html body .events-hero-text, html body .newsletter-hero-text, html body .my-courses-hero-text, html body .my-asesorias-hero-text { flex: 1 1 420px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; text-align: left !important; }
+html body .shop-hero-badge, html body .asesorias-hero-badge, html body .events-hero-badge, html body .newsletter-hero-badge, html body .my-courses-hero-badge, html body .my-asesorias-hero-badge {
+  display: inline-flex; align-items: center; gap: 6px; margin: 0 !important; padding: 5px 10px !important; border-radius: 999px !important;
+  background: #eaf1fa !important; color: #1a5fc4 !important; font: 700 13px 'Source Sans 3', sans-serif !important; letter-spacing: 0 !important;
+  text-transform: none !important; box-shadow: none !important; border: 0 !important;
+}
+html body .shop-hero-title, html body .asesorias-hero-title, html body .events-hero-title, html body .newsletter-hero-title, html body .my-courses-hero-title, html body .my-asesorias-hero-title, html body .my-asesorias-title {
+  font-family: 'Montserrat', sans-serif !important; font-weight: 700 !important; font-size: clamp(28px, 3vw, 38px) !important; line-height: 1.15 !important;
+  color: #0a2a66 !important; margin: 0 !important; max-width: none !important; letter-spacing: -0.01em;
+  background: none !important; -webkit-text-fill-color: #0a2a66 !important;
+}
+html body .shop-hero-title-accent, html body .asesorias-hero-title-accent, html body .events-hero-title-accent, html body .newsletter-hero-title-accent, html body .my-courses-hero-title-accent, html body .my-asesorias-hero-title-accent { background: none !important; -webkit-text-fill-color: #0a2a66 !important; color: #0a2a66 !important; }
+html body .shop-hero-description, html body .asesorias-hero-description, html body .events-hero-description, html body .newsletter-hero-description, html body .my-courses-hero-description, html body .my-asesorias-hero-description, html body .my-asesorias-subtitle {
+  font-size: 18px !important; line-height: 1.55 !important; color: #45556f !important; margin: 0 !important; max-width: 720px !important;
+}
+html body .shop-hero-features, html body .asesorias-hero-features, html body .events-hero-features, html body .newsletter-hero-features, html body .my-courses-hero-features, html body .my-asesorias-hero-features { justify-content: flex-start !important; gap: 8px !important; margin-top: 4px; }
+html body .shop-hero-feature, html body .asesorias-hero-feature, html body .events-hero-feature, html body .newsletter-hero-feature, html body .my-courses-hero-feature, html body .my-asesorias-hero-feature {
+  padding: 5px 10px !important; border-radius: 999px !important; background: #eef2f7 !important; border: 0 !important; backdrop-filter: none !important;
+  box-shadow: none !important; transform: none !important; gap: 6px !important;
+}
+html body .shop-hero-feature, html body .asesorias-hero-feature, html body .events-hero-feature, html body .newsletter-hero-feature, html body .my-courses-hero-feature, html body .my-asesorias-hero-feature span { font-size: 13px !important; font-weight: 700 !important; color: #5b6b84 !important; }
+html body .shop-hero-feature, html body .asesorias-hero-feature, html body .events-hero-feature, html body .newsletter-hero-feature, html body .my-courses-hero-feature, html body .my-asesorias-hero-feature i { color: #1e9e63 !important; font-size: 14px !important; }
+html body .shop-hero-button, html body .asesorias-hero-button, html body .events-hero-button, html body .newsletter-hero-button, html body .my-courses-hero-button, html body .my-asesorias-hero-button {
+  background: #1a5fc4 !important; color: #fff !important; border: 0 !important; border-radius: 10px !important; min-height: 44px;
+  padding: 10px 18px !important; font: 700 15px 'Source Sans 3', sans-serif !important; text-transform: none !important; letter-spacing: 0 !important;
+  box-shadow: 0 10px 24px rgba(26, 95, 196, .22) !important; margin: 4px 0 0 !important;
+}
+html body .shop-hero-button, html body .asesorias-hero-button, html body .events-hero-button, html body .newsletter-hero-button, html body .my-courses-hero-button, html body .my-asesorias-hero-button:hover { background: #0a2a66 !important; transform: none !important; }
+/* Ilustraciones decorativas grandes: fuera del encabezado compacto */
+html body .newsletter-hero-illustration, html body .asesorias-hero-image, html body .my-courses-hero-illustration { display: none !important; }
+/* El calendario de Eventos se mantiene, como tarjeta blanca */
+html body .events-hero-calendar { flex: 0 1 380px; border: 1px solid #e5ebf3; border-radius: 18px !important; box-shadow: 0 6px 18px rgba(10, 42, 102, .05) !important; }
+
+/* Títulos de sección de los listados: compactos, alineados a la izquierda */
+html body .shop-products-title, html body .events-section-title, html body .asesorias-section-title,
+html body .newsletter-section-title, html body .my-courses-section-title {
+  font-family: 'Montserrat', sans-serif !important; font-weight: 700 !important; font-size: 24px !important; color: #0a2a66 !important;
+  text-align: left !important; justify-content: flex-start !important; margin: 0 0 20px !important;
+  background: none !important; -webkit-text-fill-color: #0a2a66 !important;
+}
+html body .shop-products-title i, html body .events-section-title i { display: none; }
+html body .shop-products-header { text-align: left !important; align-items: flex-start !important; }
+html body .shop-products-title::after, html body .events-section-title::after, html body .asesorias-section-title::after { display: none !important; }
+
+/* Mis compras y Mis eventos: mismo encabezado compacto, alineado a la izquierda, sin ícono */
+html body .purchases-header, html body .my-events-header {
+  text-align: left !important; align-items: flex-start !important; justify-content: flex-start !important;
+  padding: 8px 0 20px !important; margin: 0 0 20px !important; border-bottom: 1px solid #e5ebf3; background: none !important;
+}
+html body .purchases-title, html body .my-events-header h1 {
+  font-family: 'Montserrat', sans-serif !important; font-weight: 700 !important; font-size: clamp(28px, 3vw, 38px) !important;
+  color: #0a2a66 !important; margin: 0 0 6px !important; justify-content: flex-start !important;
+  background: none !important; -webkit-text-fill-color: #0a2a66 !important;
+}
+html body .purchases-title i, html body .my-events-header h1 i { display: none !important; }
+html body .purchases-subtitle, html body .my-events-header p { font-size: 18px !important; color: #45556f !important; margin: 0 !important; text-align: left !important; }
+html body .btn-browse { background: #1a5fc4 !important; border: 0 !important; border-radius: 10px !important; color: #fff !important; font-weight: 700 !important; }
+html body .btn-browse:hover { background: #0a2a66 !important; }

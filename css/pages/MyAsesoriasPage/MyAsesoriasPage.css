@@ -1,0 +1,488 @@
+/* ============================================
+   MY ASESORIAS PAGE - ESTILOS PERSONALIZADOS
+   ============================================ */
+
+.my-asesorias-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+
+.my-asesorias-hero {
+  background: linear-gradient(135deg, #eaf1fa 0%, #cfe0f5 50%, #9fd4fa 100%);
+  padding: 3rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.my-asesorias-hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(26, 95, 196, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.my-asesorias-hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.my-asesorias-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0a2a66;
+  margin: 0 0 0.5rem 0;
+}
+
+.my-asesorias-subtitle {
+  font-size: 1.125rem;
+  color: #45556f;
+  margin: 0;
+}
+
+/* ============================================
+   STATS SECTION
+   ============================================ */
+
+.my-asesorias-stats {
+  padding: 2rem;
+  background: #ffffff;
+  border-bottom: 1px solid #e5ebf3;
+}
+
+.my-asesorias-stats-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.my-asesorias-stat-card {
+  background: #f4f7fb;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.my-asesorias-stat-card:hover {
+  border-color: #1a5fc4;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(26, 95, 196, 0.15);
+}
+
+.my-asesorias-stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.my-asesorias-stat-content {
+  flex: 1;
+}
+
+.my-asesorias-stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0a2a66;
+  margin: 0 0 0.25rem 0;
+}
+
+.my-asesorias-stat-label {
+  font-size: 0.875rem;
+  color: #5b6b84;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ============================================
+   FILTERS SECTION
+   ============================================ */
+
+.my-asesorias-filters {
+  padding: 1.5rem 2rem;
+  background: #ffffff;
+  border-bottom: 1px solid #e5ebf3;
+}
+
+.my-asesorias-filters-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.my-asesorias-filter-btn {
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #e5ebf3;
+  background: #ffffff;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #5b6b84;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.my-asesorias-filter-btn:hover {
+  border-color: #1a5fc4;
+  color: #1a5fc4;
+}
+
+.my-asesorias-filter-btn.active {
+  background: linear-gradient(135deg, #1a5fc4 0%, #0a2a66 100%);
+  border-color: #1a5fc4;
+  color: #ffffff;
+}
+
+/* ============================================
+   CONTENT SECTION
+   ============================================ */
+
+.my-asesorias-content {
+  padding: 3rem 2rem;
+}
+
+.my-asesorias-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.my-asesorias-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+  color: #5b6b84;
+}
+
+.my-asesorias-spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid #e5ebf3;
+  border-top-color: #1a5fc4;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.my-asesorias-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #5b6b84;
+}
+
+.my-asesorias-empty > i {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  color: #cbd5e0;
+}
+
+.my-asesorias-empty h3 {
+  font-size: 1.5rem;
+  color: #2d3748;
+  margin: 0 0 0.5rem 0;
+}
+
+.my-asesorias-empty p {
+  font-size: 1rem;
+  margin: 0 0 2rem 0;
+}
+
+.my-asesorias-browse-btn {
+  background: linear-gradient(135deg, #1a5fc4 0%, #0a2a66 100%);
+  color: #ffffff;
+  border: none;
+  padding: 0.875rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 4px 6px rgba(26, 95, 196, 0.3);
+}
+
+.my-asesorias-browse-btn i {
+  font-size: 1rem;
+  margin: 0;
+  color: inherit;
+}
+
+.my-asesorias-browse-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(26, 95, 196, 0.4);
+}
+
+.my-asesorias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+/* ============================================
+   ASESORIA CARD
+   ============================================ */
+
+.my-asesoria-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.my-asesoria-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(26, 95, 196, 0.15);
+  border-color: #1a5fc4;
+}
+
+.my-asesoria-card-header {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #eaf1fa 0%, #cfe0f5 100%);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+}
+
+.my-asesoria-profesor-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.my-asesoria-profesor-placeholder {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1a5fc4 0%, #0a2a66 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 2rem;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.my-asesoria-profesor-info {
+  flex: 1;
+}
+
+.my-asesoria-profesor-name {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #0a2a66;
+  margin: 0 0 0.25rem 0;
+}
+
+.my-asesoria-profesor-especialidad {
+  font-size: 0.875rem;
+  color: #5b6b84;
+  margin: 0;
+}
+
+.my-asesoria-status-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 2px solid;
+}
+
+.my-asesoria-card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.my-asesoria-time-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.my-asesoria-time-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem;
+  background: #f4f7fb;
+  border-radius: 0.5rem;
+  border-left: 4px solid #1a5fc4;
+}
+
+.my-asesoria-time-item i {
+  font-size: 1.25rem;
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+
+.my-asesoria-time-item div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.my-asesoria-time-item strong {
+  font-size: 0.75rem;
+  color: #5b6b84;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.my-asesoria-time-item span {
+  font-size: 0.875rem;
+  color: #0a2a66;
+  font-weight: 500;
+}
+
+.my-asesoria-description {
+  padding: 1rem;
+  background: #f4f7fb;
+  border-radius: 0.5rem;
+}
+
+.my-asesoria-description p {
+  font-size: 0.875rem;
+  color: #45556f;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.my-asesoria-zoom {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem;
+  background: linear-gradient(135deg, #eaf1fa 0%, #cfe0f5 100%);
+  border-radius: 0.5rem;
+}
+
+.my-asesoria-zoom i {
+  color: #1a5fc4;
+  font-size: 1.25rem;
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+
+.my-asesoria-zoom div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.my-asesoria-zoom strong {
+  font-size: 0.75rem;
+  color: #5b6b84;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.my-asesoria-zoom a {
+  font-size: 0.875rem;
+  color: #3aa8f0;
+  text-decoration: none;
+  font-weight: 500;
+  word-break: break-all;
+}
+
+.my-asesoria-zoom a:hover {
+  text-decoration: underline;
+}
+
+.my-asesoria-price {
+  padding: 1rem;
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+  border-radius: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.my-asesoria-price-label {
+  font-size: 0.875rem;
+  color: #065f46;
+  font-weight: 600;
+}
+
+.my-asesoria-price-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a5fc4;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+  .my-asesorias-title {
+    font-size: 2rem;
+  }
+
+  .my-asesorias-stats-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .my-asesorias-filters-container {
+    flex-direction: column;
+  }
+
+  .my-asesorias-filter-btn {
+    width: 100%;
+  }
+
+  .my-asesorias-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .my-asesoria-card-header {
+    flex-wrap: wrap;
+  }
+
+  .my-asesoria-status-badge {
+    width: 100%;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+}
+
+

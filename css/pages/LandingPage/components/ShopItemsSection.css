@@ -1,0 +1,111 @@
+.shop-items-section {
+  background: var(--bg-primary);
+  padding: var(--space-20) 0;
+}
+
+.shop-items-section__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.shop-items-section__header {
+  text-align: center;
+  margin-bottom: var(--space-12);
+}
+
+.shop-items-section__title {
+  font-size: var(--text-5xl);
+  font-weight: var(--font-black);
+  color: var(--neutral-800);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.shop-items-section__subtitle {
+  font-size: var(--text-xl);
+  color: var(--neutral-600);
+  margin: 0;
+}
+
+.shop-items-section__loading {
+  text-align: center;
+  padding: var(--space-12);
+  color: var(--neutral-600);
+  font-size: var(--text-lg);
+}
+
+.shop-items-section__carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.shop-items-section__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  flex: 1;
+  overflow: hidden;
+}
+
+.shop-items-section__arrow {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--duration-200) var(--ease-in-out);
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.shop-items-section__arrow:hover {
+  background: var(--primary);
+  color: white;
+  transform: scale(1.1);
+  box-shadow: var(--shadow-lg);
+}
+
+.shop-items-section__arrow:active {
+  transform: scale(0.95);
+}
+
+.shop-items-section__arrow i {
+  font-size: var(--text-lg);
+}
+
+@media (max-width: 1024px) {
+  .shop-items-section__cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .shop-items-section {
+    padding: var(--space-16) 0;
+  }
+
+  .shop-items-section__title {
+    font-size: var(--text-4xl);
+  }
+
+  .shop-items-section__subtitle {
+    font-size: var(--text-lg);
+  }
+
+  .shop-items-section__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-items-section__arrow {
+    width: 40px;
+    height: 40px;
+  }
+}
+

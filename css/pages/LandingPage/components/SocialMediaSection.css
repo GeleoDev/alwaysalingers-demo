@@ -1,0 +1,146 @@
+.social-media {
+  background: var(--bg-secondary);
+  padding: var(--space-16) 0;
+}
+
+.social-media__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.social-media__header {
+  text-align: center;
+  margin-bottom: var(--space-12);
+}
+
+.social-media__title {
+  font-size: var(--text-4xl);
+  font-weight: var(--font-black);
+  color: var(--neutral-800);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.social-media__subtitle {
+  font-size: var(--text-lg);
+  color: var(--neutral-600);
+  margin: 0;
+}
+
+.social-media__links {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.social-media__link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-8);
+  border-radius: var(--radius-xl);
+  text-decoration: none;
+  transition: all var(--duration-200) var(--ease-in-out);
+  min-width: 120px;
+  border: 2px solid transparent;
+}
+
+.social-media__link i {
+  font-size: var(--text-3xl);
+  transition: transform var(--duration-200) var(--ease-in-out);
+}
+
+.social-media__link span {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.social-media__link--instagram {
+  background: linear-gradient(135deg, #E4405F 0%, #C13584 100%);
+  color: white;
+}
+
+.social-media__link--instagram:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgba(225, 48, 108, 0.4);
+}
+
+.social-media__link--facebook {
+  background: linear-gradient(135deg, #1877F2 0%, #0C63D4 100%);
+  color: white;
+}
+
+.social-media__link--facebook:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgba(24, 119, 242, 0.4);
+}
+
+.social-media__link--tiktok {
+  background: linear-gradient(135deg, #000000 0%, #333333 100%);
+  color: white;
+}
+
+.social-media__link--tiktok:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
+}
+
+.social-media__link--whatsapp {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: white;
+}
+
+.social-media__link--whatsapp:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgba(37, 211, 102, 0.4);
+}
+
+.social-media__link--email {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  color: white;
+}
+
+.social-media__link--email:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgba(78, 215, 220, 0.4);
+}
+
+.social-media__link:hover i {
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .social-media {
+    padding: var(--space-12) 0;
+  }
+
+  .social-media__title {
+    font-size: var(--text-3xl);
+  }
+
+  .social-media__subtitle {
+    font-size: var(--text-base);
+  }
+
+  .social-media__links {
+    gap: var(--space-3);
+  }
+
+  .social-media__link {
+    min-width: 100px;
+    padding: var(--space-4) var(--space-6);
+  }
+
+  .social-media__link i {
+    font-size: var(--text-2xl);
+  }
+
+  .social-media__link span {
+    font-size: var(--text-xs);
+  }
+}
+

@@ -1,0 +1,67 @@
+.app-shell {
+  flex: 1 0 auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-primary, #f9fcfc);
+  color: var(--neutral-800, #1a1b1b);
+}
+
+.app-shell > main {
+  flex: 1 0 auto;
+  min-width: 0;
+}
+
+/* El footer queda siempre después del contenido y no se colapsa con el flex */
+.app-shell > footer {
+  flex-shrink: 0;
+  position: relative;
+  z-index: 5;
+  width: 100%;
+}
+
+.app-shell > main:focus {
+  outline: none;
+}
+
+.notification-stack {
+  position: fixed;
+  top: 96px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: var(--z-toast, 1080);
+  max-width: min(360px, 90vw);
+}
+
+.notification-stack .notification {
+  position: static;
+  top: auto;
+  right: auto;
+  width: 100%;
+  margin: 0;
+}
+
+.notification-close-btn {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  transition: transform 0.2s ease;
+}
+
+.notification-close-btn:hover {
+  transform: scale(1.05);
+}
+
+.notification-close-btn:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.6);
+  outline-offset: 2px;
+}

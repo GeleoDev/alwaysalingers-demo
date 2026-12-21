@@ -1,0 +1,210 @@
+.mp-bricks-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Dentro del panel de checkout (sin doble marco; el borde lo da CDF-wrap) */
+.mp-bricks-container--embedded {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mp-bricks-container--embedded .mp-bricks-payment-form {
+  box-shadow: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin-bottom: 0;
+  background: transparent;
+}
+
+.mp-bricks-container--embedded .mp-bricks-loading {
+  padding: 2rem 1rem;
+}
+
+.mp-bricks-container--embedded .mp-bricks-error-banner,
+.mp-bricks-container--embedded .mp-bricks-test-mode {
+  margin-bottom: 1rem;
+  border-radius: 0.65rem;
+}
+
+.mp-bricks-container--embedded .mp-bricks-test-info {
+  margin-top: 1rem;
+  border-radius: 0.65rem;
+  border-color: #e5ebf3;
+  background: #f4f7fb;
+}
+
+.mp-bricks-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.mp-bricks-spinner {
+  font-size: 2rem;
+  color: #1a5fc4;
+  margin-bottom: 1rem;
+}
+
+.mp-bricks-loading p {
+  color: #5b6b84;
+  font-size: 0.9rem;
+}
+
+.mp-bricks-error {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.mp-bricks-error-icon {
+  font-size: 2.5rem;
+  color: #ffc107;
+  margin-bottom: 1rem;
+}
+
+.mp-bricks-error-message h3 {
+  color: #856404;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.mp-bricks-error-message p {
+  color: #856404;
+  margin: 0.5rem 0;
+}
+
+.mp-bricks-error-help {
+  font-size: 0.85rem;
+  margin-top: 1rem;
+}
+
+.mp-bricks-error-help code {
+  background: #f8f9fa;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  color: #d63384;
+}
+
+.mp-bricks-error-banner {
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #721c24;
+}
+
+.mp-bricks-error-banner i {
+  font-size: 1.2rem;
+}
+
+.mp-bricks-error-close {
+  background: none;
+  border: none;
+  color: #721c24;
+  cursor: pointer;
+  padding: 0;
+  margin-left: auto;
+  font-size: 1.2rem;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.mp-bricks-error-close:hover {
+  opacity: 1;
+}
+
+.mp-bricks-test-mode {
+  background: #d1ecf1;
+  border: 1px solid #bee5eb;
+  border-radius: 6px;
+  padding: 10px 16px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #0c5460;
+  font-size: 0.9rem;
+}
+
+.mp-bricks-test-mode i {
+  font-size: 1.1rem;
+}
+
+.mp-bricks-payment-form {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  min-height: 280px;
+}
+
+.mp-bricks-container--embedded .mp-bricks-payment-form {
+  min-height: 260px;
+}
+
+#mp-bricks-container {
+  min-height: 240px;
+}
+
+.mp-bricks-test-info {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.mp-bricks-test-info h4 {
+  margin: 0 0 12px 0;
+  color: #495057;
+  font-size: 1rem;
+}
+
+.mp-bricks-test-info ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.mp-bricks-test-info li {
+  margin: 6px 0;
+}
+
+.mp-bricks-test-info strong {
+  color: #495057;
+}
+
+/* Estilos para el componente de MercadoPago */
+.mp-bricks-payment-form .mp-form-container {
+  font-family: inherit;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mp-bricks-container {
+    padding: 10px;
+  }
+
+  .mp-bricks-payment-form {
+    padding: 15px;
+  }
+}
+

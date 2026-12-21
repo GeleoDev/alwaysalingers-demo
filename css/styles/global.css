@@ -1,0 +1,96 @@
+/* Estilos globales para tipografía consistente en todo el proyecto */
+
+/* Aplicar tipografía a todo el body */
+body {
+    font-family: var(--font-primary);
+    line-height: 1.6;
+}
+
+/* Títulos principales */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-secondary);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+/* Elementos específicos que deben usar font-secondary */
+.navbar-logo,
+.hero h1,
+.section-title,
+.card-title,
+.page-title,
+.course-title,
+.modules-title,
+.stats-title,
+.description-title,
+.sidebar-title {
+    font-family: var(--font-secondary);
+}
+
+/* Botones y elementos interactivos */
+.btn,
+button,
+input,
+textarea,
+select {
+    font-family: var(--font-primary);
+}
+
+/* Tablas */
+table,
+th,
+td {
+    font-family: var(--font-primary);
+}
+
+/* Formularios */
+.form-label,
+.form-input,
+.form-textarea {
+    font-family: var(--font-primary);
+}
+
+/* Navegación */
+.nav-link,
+.sidebar-link {
+    font-family: var(--font-primary);
+}
+
+/* Estadísticas y números */
+.stat-number,
+.course-stat-number {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+}
+
+/* Labels y textos pequeños */
+.stat-label,
+.course-stat-label,
+.form-help {
+    font-family: var(--font-primary);
+    font-size: 0.875rem;
+}
+
+/* Asegurar que los elementos hereden la tipografía */
+* {
+    font-family: inherit;
+}
+
+/* Override para elementos que necesitan font-secondary */
+h1, h2, h3, h4, h5, h6,
+.navbar-logo,
+.hero h1,
+.section-title,
+.card-title,
+.page-title,
+.course-title,
+.modules-title,
+.stats-title,
+.description-title,
+.sidebar-title,
+.stat-number,
+.course-stat-number {
+    font-family: var(--font-secondary) !important;
+}
+
+

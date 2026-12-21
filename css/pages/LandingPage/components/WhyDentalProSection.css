@@ -1,0 +1,171 @@
+.why-dentalpro {
+  background: var(--bg-secondary);
+  padding: var(--space-20) 0;
+  position: relative;
+}
+
+.why-dentalpro__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-16);
+  align-items: center;
+}
+
+.why-dentalpro__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.why-dentalpro__title {
+  font-family: 'Open Sans', sans-serif;
+  font-size: var(--text-5xl);
+  font-weight: var(--font-black);
+  color: var(--neutral-800);
+  line-height: var(--leading-tight);
+  margin: 0;
+}
+
+.why-dentalpro__title-accent {
+  font-family: 'Open Sans', sans-serif;
+  color: var(--primary);
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.why-dentalpro__subtitle {
+  font-size: var(--text-xl);
+  color: var(--neutral-600);
+  line-height: var(--leading-relaxed);
+  margin: 0;
+}
+
+.why-dentalpro__features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6);
+  margin-top: var(--space-4);
+}
+
+.why-dentalpro__feature {
+  padding: var(--space-5);
+  background: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--neutral-200);
+  transition: all var(--duration-200) var(--ease-in-out);
+}
+
+.why-dentalpro__feature:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary);
+}
+
+.why-dentalpro__feature-icon {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-4);
+  color: white;
+  font-size: var(--text-2xl);
+}
+
+.why-dentalpro__feature-title {
+  font-family: 'Open Sans', sans-serif;
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  color: var(--neutral-800);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.why-dentalpro__feature-text {
+  font-size: var(--text-base);
+  color: var(--neutral-600);
+  line-height: var(--leading-relaxed);
+  margin: 0;
+}
+
+.why-dentalpro__image {
+  position: relative;
+}
+
+.why-dentalpro__image-wrapper {
+  position: relative;
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+
+.why-dentalpro__image-img {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.why-dentalpro__image-badge {
+  position: absolute;
+  bottom: var(--space-6);
+  left: var(--space-6);
+  background: var(--bg-secondary);
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+.why-dentalpro__image-badge i {
+  color: var(--warning);
+  font-size: var(--text-lg);
+}
+
+@media (max-width: 1024px) {
+  .why-dentalpro__container {
+    grid-template-columns: 1fr;
+    gap: var(--space-12);
+  }
+
+  .why-dentalpro__image-img {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .why-dentalpro {
+    padding: var(--space-16) 0;
+  }
+
+  .why-dentalpro__title {
+    font-size: var(--text-4xl);
+  }
+
+  .why-dentalpro__subtitle {
+    font-size: var(--text-lg);
+  }
+
+  .why-dentalpro__features {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .why-dentalpro__image-img {
+    min-height: 300px;
+  }
+}
+

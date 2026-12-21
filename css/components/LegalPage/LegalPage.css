@@ -1,0 +1,52 @@
+.aa-legal { background: #f4f7fb; color: #33415c; padding-bottom: 72px; }
+.aa-legal__wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.aa-legal__head { background: #fff; border-bottom: 1px solid #e1e8f2; padding: 48px 0 0; }
+.aa-legal__eyebrow { margin: 0 0 8px; color: #1a5fc4; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.aa-legal h1 { margin: 0 0 12px; color: #0a2a66; font-family: Montserrat, sans-serif; font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 800; }
+.aa-legal__intro { max-width: 65ch; margin: 0 0 8px; font-size: 1.05rem; line-height: 1.6; }
+.aa-legal__fecha { margin: 0 0 24px; color: #5b6b86; font-size: .9rem; }
+.aa-legal__docs { display: flex; gap: 24px; overflow-x: auto; }
+.aa-legal__docs a { padding: 12px 0; border-bottom: 3px solid transparent; color: #5b6b86; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.aa-legal__docs a:hover, .aa-legal__docs a[aria-current] { color: #1a5fc4; }
+.aa-legal__docs a[aria-current] { border-color: #1a5fc4; }
+.aa-legal__grid { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 48px; align-items: start; padding-top: 40px; }
+.aa-legal__indice { position: sticky; top: 100px; max-height: calc(100vh - 120px); overflow-y: auto; font-size: .92rem; }
+.aa-legal__indice h2 { margin: 0 0 12px; color: #0a2a66; font-size: .95rem; font-weight: 700; }
+.aa-legal__indice ol { margin: 0; padding-left: 20px; }
+.aa-legal__indice li { margin-bottom: 8px; }
+.aa-legal__indice a { color: #33415c; text-decoration: none; }
+.aa-legal__indice a:hover { color: #1a5fc4; text-decoration: underline; }
+.aa-legal article { max-width: 72ch; }
+.aa-legal__resumen { margin-bottom: 40px; padding: 24px; border: 1px solid #c9dcf7; border-radius: 14px; background: #eaf2fd; }
+.aa-legal__resumen p { margin: 12px 0 0; font-size: .88rem; color: #4a5a76; }
+.aa-legal section { margin-bottom: 36px; scroll-margin-top: 100px; }
+.aa-legal article h2 { margin: 0 0 12px; color: #0a2a66; font-family: Montserrat, sans-serif; font-size: 1.25rem; font-weight: 700; }
+.aa-legal article h3 { margin: 20px 0 6px; color: #0a2a66; font-size: 1.02rem; font-weight: 700; }
+.aa-legal article p, .aa-legal article li { line-height: 1.7; }
+.aa-legal article section p { margin: 0 0 12px; }
+.aa-legal article ul { margin: 0 0 12px; padding-left: 22px; }
+.aa-legal article li { margin-bottom: 6px; }
+.aa-legal article a { color: #1a5fc4; text-decoration: underline; }
+
+.aa-legal__card { max-width: 640px; margin: 40px auto 0; padding: 32px; border: 1px solid #e1e8f2; border-radius: 16px; background: #fff; }
+.aa-legal__card h2 { margin: 0 0 12px; color: #0a2a66; font-family: Montserrat, sans-serif; font-size: 1.3rem; font-weight: 700; }
+.aa-legal__campo { margin-bottom: 18px; }
+.aa-legal__campo label { display: block; margin-bottom: 6px; color: #0a2a66; font-weight: 600; }
+.aa-legal__campo input, .aa-legal__campo textarea { width: 100%; padding: 12px 14px; border: 1px solid #b8c6dc; border-radius: 10px; font: inherit; }
+.aa-legal__campo small { color: #5b6b86; }
+.aa-legal__btn { display: inline-block; padding: 12px 24px; border: 0; border-radius: 10px; background: #1a5fc4; color: #fff; font-weight: 700; text-decoration: none; }
+.aa-legal__btn:hover { background: #134a9c; color: #fff; }
+.aa-legal__btn:disabled { opacity: .6; }
+.aa-legal :focus-visible, .aa-legal-banner :focus-visible { outline: 3px solid #7db0f5; outline-offset: 2px; }
+.aa-legal__error { padding: 12px 14px; border-radius: 10px; background: #fdecec; color: #9b1c1c; }
+.aa-legal__codigo { display: block; margin: 12px 0; color: #0a2a66; font-size: 1.6rem; font-weight: 800; letter-spacing: .04em; overflow-wrap: anywhere; }
+
+.aa-legal-banner { position: fixed; z-index: 1040; right: 16px; bottom: 16px; left: 16px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; max-width: 860px; margin: 0 auto; padding: 16px 20px; border: 1px solid #c9dcf7; border-radius: 14px; background: #fff; box-shadow: 0 12px 32px rgba(10, 42, 102, .18); color: #33415c; }
+.aa-legal-banner p { flex: 1 1 320px; margin: 0; }
+
+@media (max-width: 860px) {
+  .aa-legal__grid { grid-template-columns: 1fr; gap: 28px; }
+  .aa-legal__indice { position: static; max-height: none; padding: 20px; border: 1px solid #e1e8f2; border-radius: 14px; background: #fff; }
+  .aa-legal__card { padding: 24px 20px; }
+}
+.aa-legal__card [tabindex="-1"] { outline: none; scroll-margin-top: 160px; }

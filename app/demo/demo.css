@@ -1,0 +1,51 @@
+/* Botón "DEMO" (solo existe en la demo) */
+.aa-demo { position: fixed; left: 14px; bottom: 14px; z-index: 2147483000; font-family: 'Open Sans', Arial, sans-serif; }
+.aa-demo__toggle { border: 0; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 800; letter-spacing: .12em;
+  color: #fff; background: rgba(15, 23, 42, .78); box-shadow: 0 6px 18px rgba(15, 23, 42, .25); cursor: pointer; }
+.aa-demo__toggle:hover, .aa-demo.is-open .aa-demo__toggle { background: #0f172a; }
+.aa-demo__panel { position: absolute; left: 0; bottom: calc(100% + 8px); width: 290px; padding: 14px; border-radius: 14px; background: #fff;
+  color: #0f172a; box-shadow: 0 18px 48px rgba(15, 23, 42, .28); border: 1px solid #e2e8f0; }
+.aa-demo__title { margin: 0 0 4px; font-weight: 800; font-size: 14px; }
+.aa-demo__text { margin: 0 0 10px; font-size: 12px; color: #475569; line-height: 1.45; }
+.aa-demo__label { margin: 0 0 6px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #64748b; }
+.aa-demo__btn { display: block; width: 100%; text-align: left; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc;
+  padding: 8px 10px; margin-bottom: 6px; cursor: pointer; }
+.aa-demo__btn strong { display: block; font-size: 13px; color: #0f172a; }
+.aa-demo__btn span { display: block; font-size: 11px; color: #64748b; }
+.aa-demo__btn:hover { border-color: #3aa8f0; background: #f0f9ff; }
+.aa-demo__btn.is-current { border-color: #3aa8f0; box-shadow: inset 3px 0 0 #3aa8f0; }
+.aa-demo__link { display: block; width: 100%; margin-top: 6px; border: 0; background: none; padding: 4px 0; text-align: left;
+  font-size: 12px; font-weight: 600; color: #2563eb; cursor: pointer; }
+.aa-demo__link--danger { color: #b91c1c; }
+.aa-demo__toggle { position: relative; }
+.aa-demo__dot { position: absolute; top: -2px; right: -2px; width: 9px; height: 9px; border-radius: 50%; background: #ef4444; border: 2px solid #fff; }
+.aa-demo__count { display: inline-block; min-width: 18px; padding: 0 5px; border-radius: 999px; background: #ef4444; color: #fff; font-size: 11px; text-align: center; }
+.aa-demo__back { margin: 0 0 6px; }
+.aa-demo__mails { max-height: 320px; overflow: auto; margin: 0 -4px; padding: 0 4px; }
+.aa-demo__mail { border: 1px solid #e2e8f0; border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; font-size: 12px; }
+.aa-demo__mail-head { display: flex; justify-content: space-between; gap: 8px; }
+.aa-demo__mail-head strong { font-size: 12px; }
+.aa-demo__mail-head span, .aa-demo__mail-to { color: #64748b; font-size: 11px; }
+.aa-demo__mail p { margin: 6px 0; color: #334155; line-height: 1.4; }
+.aa-demo__mail-link { display: inline-block; font-weight: 700; color: #2563eb; text-decoration: none; }
+
+/* Pago simulado (reemplaza al formulario de Mercado Pago en la demo) */
+.aa-demo-mp { border: 1px dashed #93c5fd; border-radius: 12px; background: #f0f9ff; padding: 16px 18px; color: #0f172a; }
+.aa-demo-mp__badge { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: #1d4ed8; background: #dbeafe; border-radius: 999px; padding: 3px 10px; }
+.aa-demo-mp__title { margin: 10px 0 4px; font-weight: 700; }
+.aa-demo-mp__text { margin: 0; font-size: 14px; color: #334155; line-height: 1.5; }
+.aa-demo-mp__btn { margin-top: 12px; border: 0; border-radius: 10px; padding: 10px 16px; font-weight: 700; color: #fff; background: #009ee3; cursor: pointer; }
+.aa-demo-mp__btn:disabled { opacity: .7; cursor: default; }
+
+/* Pantalla de pago simulado de la consulta */
+.aa-demo-checkout { min-height: 70vh; display: flex; align-items: center; justify-content: center; padding: 48px 16px; background: #f1f5f9; }
+.aa-demo-checkout__card { width: 100%; max-width: 480px; background: #fff; border-radius: 16px; box-shadow: 0 10px 30px rgba(15, 23, 42, .08); padding: 28px; color: #0f172a; }
+.aa-demo-checkout__title { font-size: 22px; font-weight: 800; margin: 12px 0 6px; color: #0f172a; }
+.aa-demo-checkout__detail { margin: 18px 0 0; border-top: 1px solid #e2e8f0; }
+.aa-demo-checkout__detail > div { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #e2e8f0; font-size: 14px; }
+.aa-demo-checkout__detail dt { font-weight: 600; color: #475569; }
+.aa-demo-checkout__detail dd { margin: 0; text-align: right; }
+.aa-demo-checkout__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.aa-demo-checkout__ghost { margin-top: 12px; border: 1px solid #cbd5e1; border-radius: 10px; padding: 10px 16px; font-weight: 600; background: #fff; color: #334155; cursor: pointer; }
+.aa-demo-checkout__link { display: block; margin-top: 18px; border: 0; background: none; padding: 0; color: #1d4ed8; font-weight: 600; cursor: pointer; }
+.aa-demo-checkout__error { margin: 12px 0 0; color: #b91c1c; font-weight: 600; }

@@ -1,0 +1,227 @@
+.admin-content.admin-reports {
+  background: linear-gradient(180deg, #eaf1fa 0%, #f4f7fb 18%, #eef2f7 100%);
+}
+
+.admin-reports {
+  --ar-surface: #f4f7fb;
+  --ar-card: #ffffff;
+  --ar-border: rgba(10, 42, 102, 0.08);
+  --ar-accent: #0a2a66;
+  --ar-accent-soft: rgba(79, 70, 229, 0.12);
+  --ar-text: #0a2a66;
+  --ar-muted: #5b6b84;
+}
+
+.admin-reports .AR-hero {
+  background: linear-gradient(135deg, #312e81 0%, #0a2a66 48%, #1a5fc4 100%);
+  border-radius: 1rem;
+  padding: 1.5rem 1.75rem;
+  color: #fff;
+  box-shadow: 0 18px 40px rgba(79, 70, 229, 0.28);
+  margin-bottom: 1.5rem;
+}
+
+/* Título e icono en blanco (Bootstrap/App suelen forzar color en h1) */
+.admin-reports .AR-hero-title,
+.admin-reports .AR-hero-title .bi {
+  color: #ffffff !important;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  text-shadow: 0 1px 4px rgba(10, 42, 102, 0.35);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.admin-reports .AR-hero-sub {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92) !important;
+  font-size: 0.95rem;
+  max-width: 40rem;
+  line-height: 1.5;
+}
+
+.admin-reports .AR-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.admin-reports .AR-kpi {
+  background: var(--ar-card);
+  border: 1px solid var(--ar-border);
+  border-radius: 0.75rem;
+  padding: 1rem 1.1rem;
+  box-shadow: 0 1px 2px rgba(10, 42, 102, 0.04);
+}
+
+.admin-reports .AR-kpi-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ar-muted);
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.admin-reports .AR-kpi-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ar-text);
+  line-height: 1.2;
+}
+
+.admin-reports .AR-section-title {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ar-muted);
+  font-weight: 700;
+  margin: 0 0 0.65rem;
+  padding-left: 0.15rem;
+}
+
+.admin-reports .AR-chart-section {
+  margin-bottom: 1.75rem;
+}
+
+.admin-reports .AR-chart-section:last-of-type {
+  margin-bottom: 0;
+}
+
+.admin-reports .AR-charts-row {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 992px) {
+  .admin-reports .AR-charts-row--cols-2 {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+}
+
+.admin-reports .AR-chart-card {
+  background: var(--ar-card);
+  border: 1px solid var(--ar-border);
+  border-radius: 0.85rem;
+  overflow: hidden;
+  height: 100%;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 2px rgba(10, 42, 102, 0.04);
+}
+
+.admin-reports .AR-chart-card--balanced {
+  min-height: 300px;
+}
+
+.admin-reports .AR-chart-card--wide {
+  min-height: 280px;
+}
+
+.admin-reports .AR-chart-card-header {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--ar-border);
+  background: linear-gradient(180deg, #fff 0%, #fafbfc 100%);
+}
+
+.admin-reports .AR-chart-card-header h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ar-text);
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.admin-reports .AR-chart-card-header h3 i {
+  color: var(--ar-accent);
+  font-size: 1.05rem;
+}
+
+.admin-reports .AR-chart-card--balanced .AR-chart-body {
+  min-height: 240px;
+}
+
+.admin-reports .AR-chart-body {
+  flex: 1;
+  padding: 0.75rem 1rem 1rem;
+  position: relative;
+  min-height: 220px;
+}
+
+.admin-reports .AR-chart-canvas-wrap {
+  position: relative;
+  width: 100%;
+  height: 220px;
+}
+
+.admin-reports .AR-chart-card--balanced .AR-chart-canvas-wrap {
+  height: 240px;
+}
+
+/* Dona centrada en su columna */
+.admin-reports .AR-chart-canvas-wrap--donut {
+  height: 240px;
+  max-width: 280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.admin-reports .AR-chart-canvas-wrap--wide {
+  height: 240px;
+}
+
+@media (min-width: 992px) {
+  .admin-reports .AR-chart-card--wide .AR-chart-canvas-wrap--wide {
+    height: 260px;
+  }
+}
+
+.admin-reports .AR-chart-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  height: 100%;
+  flex: 1;
+  color: var(--ar-muted);
+  text-align: center;
+  padding: 1rem;
+}
+
+.admin-reports .AR-chart-card--balanced .AR-chart-placeholder {
+  min-height: 240px;
+}
+
+.admin-reports .AR-period .form-select {
+  max-width: 11rem;
+  border-radius: 0.5rem;
+  border-color: rgba(255, 255, 255, 0.35);
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-weight: 500;
+}
+
+.admin-reports .AR-period .form-select:focus {
+  border-color: #fff;
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.2);
+}
+
+.admin-reports .AR-period option {
+  color: #0a2a66;
+}
+
+.admin-reports .AR-denied {
+  max-width: 32rem;
+}

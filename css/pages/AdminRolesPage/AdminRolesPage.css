@@ -1,0 +1,551 @@
+/* AdminRolesPage Styles - Prefijo ARP- */
+
+/* Override Bootstrap colors with !important */
+.ARP-container .badge.bg-primary,
+.ARP-container .btn-primary,
+.ARP-container .btn-primary:hover,
+.ARP-container .btn-primary:focus,
+.ARP-container .btn-primary:active {
+  background-color: #1a5fc4 !important;
+  border-color: #1a5fc4 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .badge.bg-success,
+.ARP-container .btn-success,
+.ARP-container .btn-success:hover {
+  background-color: #10b981 !important;
+  border-color: #10b981 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .badge.bg-info,
+.ARP-container .btn-info {
+  background-color: #1a5fc4 !important;
+  border-color: #1a5fc4 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .badge.bg-secondary,
+.ARP-container .btn-secondary,
+.ARP-container .btn-outline-secondary {
+  background-color: #5b6b84 !important;
+  border-color: #5b6b84 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .btn-outline-secondary:hover {
+  background-color: #45556f !important;
+  border-color: #45556f !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .badge.bg-warning {
+  background-color: #f59e0b !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .badge.bg-danger,
+.ARP-container .btn-danger,
+.ARP-container .btn-outline-danger {
+  background-color: #ef4444 !important;
+  border-color: #ef4444 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .btn-outline-danger:hover {
+  background-color: #dc2626 !important;
+  border-color: #dc2626 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .btn-outline-primary {
+  border-color: #1a5fc4 !important;
+  color: #1a5fc4 !important;
+}
+
+.ARP-container .btn-outline-primary:hover {
+  background-color: #1a5fc4 !important;
+  border-color: #1a5fc4 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .btn-outline-success {
+  border-color: #10b981 !important;
+  color: #10b981 !important;
+}
+
+.ARP-container .btn-outline-success:hover {
+  background-color: #10b981 !important;
+  border-color: #10b981 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container {
+  padding: 1.25rem;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Header Section */
+.ARP-header {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border-radius: 1rem;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 4px 16px rgba(26, 95, 196, 0.1) !important;
+  border: 1px solid rgba(26, 95, 196, 0.2) !important;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .ARP-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.ARP-header-content {
+  flex-grow: 1;
+}
+
+.ARP-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #22324d !important;
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ARP-title i {
+  color: #1a5fc4 !important;
+  font-size: 1.5rem;
+}
+
+.ARP-subtitle {
+  font-size: 0.875rem;
+  color: #5b6b84;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.ARP-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Roles Grid */
+.ARP-roles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.ARP-role-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 1) 0%, rgba(249, 250, 251, 1) 100%);
+  border-radius: 1rem;
+  box-shadow: 0 4px 16px rgba(26, 95, 196, 0.1) !important;
+  border: 1px solid rgba(26, 95, 196, 0.2) !important;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.ARP-role-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(26, 95, 196, 0.15) !important;
+}
+
+.ARP-role-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.ARP-role-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #0a2a66;
+  margin: 0;
+}
+
+.ARP-role-description {
+  color: #5b6b84;
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+  font-size: 0.875rem;
+}
+
+.ARP-role-permissions {
+  margin-bottom: 1rem;
+}
+
+.ARP-role-permissions-title {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #0a2a66;
+  margin-bottom: 0.5rem;
+}
+
+.ARP-permissions-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ARP-permission-tag {
+  font-size: 0.75rem;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.5rem;
+}
+
+.ARP-role-stats {
+  display: flex;
+  gap: 1.25rem;
+  padding: 0.75rem;
+  background: rgba(26, 95, 196, 0.05) !important;
+  border-radius: 0.625rem;
+  margin-bottom: 1rem;
+}
+
+.ARP-role-stat {
+  flex: 1;
+  text-align: center;
+}
+
+.ARP-role-stat-number {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a5fc4 !important;
+  margin-bottom: 0.125rem;
+}
+
+.ARP-role-stat-label {
+  font-size: 0.75rem;
+  color: #5b6b84;
+  font-weight: 500;
+}
+
+.ARP-role-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.ARP-empty-roles {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border: 2px dashed rgba(26, 95, 196, 0.3) !important;
+  background: rgba(26, 95, 196, 0.05) !important;
+}
+
+.ARP-empty-icon {
+  font-size: 3.5rem;
+  color: #1a5fc4 !important;
+  margin-bottom: 1rem;
+}
+
+.ARP-empty-roles h5 {
+  font-weight: 600;
+  color: #0a2a66;
+  margin-bottom: 0.5rem;
+}
+
+.ARP-empty-roles p {
+  color: #5b6b84;
+  margin-bottom: 1.5rem;
+}
+
+.ARP-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  gap: 1rem;
+  color: #5b6b84;
+}
+
+/* Role Details Modal */
+.ARP-container .modal-content {
+  border: 1px solid rgba(26, 95, 196, 0.2) !important;
+  box-shadow: 0 8px 32px rgba(26, 95, 196, 0.15) !important;
+  max-height: 95vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.ARP-container .modal-dialog {
+  max-width: 900px;
+  margin: 1.75rem auto;
+}
+
+.ARP-container .modal.show .modal-dialog {
+  transform: none;
+}
+
+.ARP-container .modal-header {
+  border-bottom: 1px solid rgba(26, 95, 196, 0.2) !important;
+  flex-shrink: 0;
+  padding: 1.25rem 1.5rem;
+}
+
+.ARP-container .modal-header .modal-title {
+  color: #22324d !important;
+  font-weight: 700 !important;
+}
+
+.ARP-container .modal-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 1.5rem;
+  min-height: 0;
+}
+
+.ARP-container .modal-footer {
+  border-top: 1px solid rgba(26, 95, 196, 0.2) !important;
+  flex-shrink: 0;
+  padding: 1rem 1.5rem;
+}
+
+.ARP-role-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ARP-role-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: rgba(26, 95, 196, 0.05) !important;
+  border-radius: 0.75rem;
+  border-left: 3px solid #1a5fc4 !important;
+}
+
+.ARP-role-detail-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #5b6b84;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ARP-role-detail-value {
+  font-size: 1rem;
+  color: #0a2a66;
+  font-weight: 500;
+}
+
+.ARP-role-permissions-display {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+/* Permissions Container */
+.ARP-permissions-container {
+  max-height: calc(95vh - 480px);
+  overflow-y: auto;
+  padding: 0.5rem;
+  border: 1px solid rgba(26, 95, 196, 0.2);
+  border-radius: 0.75rem;
+  background: rgba(26, 95, 196, 0.02);
+}
+
+/* Scrollbar styling for permissions container */
+.ARP-permissions-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.ARP-permissions-container::-webkit-scrollbar-track {
+  background: rgba(26, 95, 196, 0.05);
+  border-radius: 4px;
+}
+
+.ARP-permissions-container::-webkit-scrollbar-thumb {
+  background: rgba(26, 95, 196, 0.3);
+  border-radius: 4px;
+}
+
+.ARP-permissions-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(26, 95, 196, 0.5);
+}
+
+/* Permission Category */
+.ARP-permission-category {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(26, 95, 196, 0.15);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.ARP-permission-category:last-child {
+  margin-bottom: 0;
+}
+
+.ARP-permission-category-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid rgba(26, 95, 196, 0.2);
+}
+
+.ARP-permission-category-header i {
+  font-size: 1.25rem;
+  color: #1a5fc4;
+}
+
+.ARP-permission-category-title {
+  flex: 1;
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #22324d;
+}
+
+.ARP-permission-category-count {
+  font-size: 0.875rem;
+  padding: 0.25rem 0.5rem;
+}
+
+/* Permissions Grid in Modal */
+.ARP-permissions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 0.75rem;
+  padding: 0.5rem;
+}
+
+.ARP-permission-checkbox {
+  display: flex;
+  align-items: flex-start;
+  padding: 0.75rem;
+  background: white;
+  border-radius: 0.5rem;
+  border: 1px solid #e5ebf3;
+  transition: all 0.2s ease;
+}
+
+.ARP-permission-checkbox:hover {
+  background: rgba(26, 95, 196, 0.05) !important;
+  border-color: #1a5fc4 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(26, 95, 196, 0.15);
+}
+
+.ARP-permission-checkbox input[type='checkbox'] {
+  margin-right: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.ARP-permission-checkbox label {
+  cursor: pointer;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  width: 100%;
+}
+
+.ARP-permission-description {
+  display: block;
+  font-size: 0.75rem;
+  color: #5b6b84;
+  font-weight: normal;
+  font-style: italic;
+  margin-left: 1.5rem;
+}
+
+/* Badges inside modals */
+.ARP-container .modal .badge.bg-primary {
+  background-color: #1a5fc4 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .modal .badge.bg-success {
+  background-color: #10b981 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .modal .badge.bg-info {
+  background-color: #1a5fc4 !important;
+  color: #ffffff !important;
+}
+
+.ARP-container .modal .badge.bg-secondary {
+  background-color: #5b6b84 !important;
+  color: #ffffff !important;
+}
+
+/* Responsive */
+@media (max-width: 1199.98px) {
+  .ARP-roles-grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ARP-container {
+    padding: 1.5rem 1rem;
+  }
+
+  .ARP-header {
+    padding: 1.5rem;
+  }
+
+  .ARP-title {
+    font-size: 1.375rem;
+  }
+
+  .ARP-roles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ARP-permissions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ARP-permission-category {
+    padding: 0.75rem;
+  }
+
+  .ARP-permission-category-header {
+    flex-wrap: wrap;
+  }
+
+  .ARP-container .modal-dialog {
+    margin: 0.5rem;
+    max-width: calc(100% - 1rem);
+  }
+
+  .ARP-container .modal-content {
+    max-height: 98vh;
+  }
+
+  .ARP-permissions-container {
+    max-height: calc(98vh - 500px);
+  }
+}
+
+
+
+
+

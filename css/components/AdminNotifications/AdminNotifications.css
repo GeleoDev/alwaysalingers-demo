@@ -1,0 +1,13 @@
+.admin-toast-container {
+  z-index: 1080;
+}
+
+.admin-toast {
+  min-width: 320px;
+  border-radius: 0.85rem;
+}
+
+
+
+
+

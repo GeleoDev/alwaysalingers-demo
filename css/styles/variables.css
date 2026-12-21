@@ -1,0 +1,54 @@
+:root {
+  /* Altura de la navbar (usada para alinear layouts sticky) */
+  --navbar-height: 80px;
+  /* Paleta de colores azules profesionales */
+  --primary-blue: #0a2a66;      /* Azul principal */
+  --secondary-blue: #1a5fc4;    /* Azul secundario */
+  --light-blue: #3aa8f0;        /* Azul claro */
+  --sky-blue: #9fd4fa;          /* Celeste */
+  --pale-blue: #eaf1fa;         /* Azul muy claro */
+  --dark-blue: #0a2a66;         /* Azul oscuro */
+
+  /* Colores neutros */
+  --white: #ffffff;
+  --light-gray: #f4f7fb;
+  --gray: #5b6b84;
+  --dark-gray: #22324d;
+  --black: #0a2a66;
+
+  /* Colores de estado */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --info: #1a5fc4;
+
+  /* Tipografía global */
+  --font-primary: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-secondary: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Espaciado */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+
+  /* Bordes */
+  --border-radius-sm: 0.25rem;
+  --border-radius-md: 0.5rem;
+  --border-radius-lg: 0.75rem;
+  --border-radius-xl: 1rem;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  /* Transiciones */
+  --transition-fast: 0.15s ease-in-out;
+  --transition-normal: 0.3s ease-in-out;
+  --transition-slow: 0.5s ease-in-out;
+}
+
+

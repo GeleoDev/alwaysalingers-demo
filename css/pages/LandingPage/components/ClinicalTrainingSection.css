@@ -1,0 +1,98 @@
+.clinical-training__header {
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: var(--space-10);
+}
+
+.clinical-training__eyebrow {
+  font-size: clamp(0.9rem, 2.2vw, 1.05rem);
+  font-weight: var(--font-semibold, 600);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--secondary);
+  margin: 0 0 var(--space-4);
+}
+
+.clinical-training__title.section-title {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  font-size: clamp(1.65rem, 4.2vw, 2.65rem) !important;
+  line-height: 1.2;
+  margin-bottom: 0 !important;
+  padding-bottom: 0;
+  border-bottom: none;
+  text-align: center;
+  color: var(--neutral-600);
+  font-weight: 800 !important;
+}
+
+/* Degradado solo en el cierre; inline + clone evita que el span se “parta” del flujo al cortar línea */
+.clinical-training__title-accent {
+  display: inline;
+  font-weight: 800;
+  background: linear-gradient(
+    135deg,
+    var(--primary, #06b6d4) 0%,
+    var(--secondary, #0ea5e9) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.clinical-training__body {
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+.clinical-training__column p {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+  color: var(--neutral-600);
+}
+
+.clinical-training__column p:last-child {
+  margin-bottom: 0;
+}
+
+.clinical-training__highlight {
+  margin: var(--space-8) 0;
+  padding: var(--space-6) var(--space-6);
+  border-radius: var(--radius-xl);
+  border: var(--border-1) solid var(--neutral-200);
+  background: linear-gradient(
+    135deg,
+    rgba(78, 215, 220, 0.08) 0%,
+    rgba(14, 165, 233, 0.06) 100%
+  );
+  box-shadow: var(--shadow-sm);
+}
+
+.clinical-training__highlight-text {
+  margin: 0;
+  font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+  font-weight: var(--font-semibold, 600);
+  line-height: 1.45;
+  color: var(--neutral-800);
+  text-align: center;
+}
+
+.clinical-training__closing {
+  font-weight: var(--font-medium, 500);
+  color: var(--neutral-700);
+}
+
+@media (min-width: 768px) {
+  .clinical-training__header {
+    margin-bottom: var(--space-12);
+  }
+
+  .clinical-training__title.section-title {
+    font-size: clamp(2rem, 3.5vw, 2.85rem) !important;
+  }
+}

@@ -1,0 +1,35 @@
+.wa-coordinate-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #25d366;
+  color: #fff !important;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 0.7rem 1.1rem;
+  text-decoration: none;
+  border: 1px solid #128c7e;
+  box-shadow: 0 6px 16px rgba(18, 140, 126, 0.22);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.wa-coordinate-btn:hover {
+  background: #1ebe5d;
+  color: #fff !important;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(18, 140, 126, 0.28);
+}
+
+.wa-coordinate-btn i {
+  font-size: 1.15rem;
+}
+
+.wa-coordinate-btn--block {
+  width: 100%;
+}
+
+.wa-coordinate-btn--lg {
+  padding: 0.9rem 1.25rem;
+  font-size: 1.05rem;
+}

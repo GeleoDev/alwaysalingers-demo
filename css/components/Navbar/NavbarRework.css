@@ -1,0 +1,58 @@
+/* Rework-1: rebranding de la barra (logo nuevo + azul). Se carga después de styles/navbar.css. */
+.dp-navbar {
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid #e5ebf3;
+  backdrop-filter: blur(8px);
+}
+.dp-navbar-container { max-width: 1240px; }
+
+.dp-navbar-logo--img {
+  background: none;
+  -webkit-text-fill-color: initial;
+  display: flex;
+  align-items: center;
+}
+.dp-navbar-logo--img img { height: 48px; width: auto; display: block; }
+
+.dp-navbar-link {
+  font-family: 'Source Sans 3', var(--font-primary);
+  font-weight: 600;
+  font-size: 16px;
+  color: #22324d;
+}
+.dp-navbar-link:hover { color: #1a5fc4; }
+.dp-navbar-link::before { background: #1a5fc4 !important; }
+
+.dp-cart-icon { color: #0a2a66; }
+.dp-cart-badge { background: #1a5fc4; }
+
+.dp-navbar .btn-outline,
+.dp-navbar .btn-ingresar {
+  font-family: 'Source Sans 3', var(--font-primary);
+  font-weight: 700;
+  color: #0a2a66;
+  border: 1.5px solid #0a2a66;
+  border-radius: 8px;
+  background: #fff;
+}
+.dp-navbar .btn-outline:hover,
+.dp-navbar .btn-ingresar:hover { background: #eef3fa; color: #0a2a66; }
+
+.dp-user-btn { border-radius: 10px; }
+.dp-user-btn:hover, .dp-user-btn.active { border-color: #1a5fc4; color: #1a5fc4; }
+
+.dp-user-dropdown-link:hover { background: #eaf1fa; color: #1a5fc4; }
+.dp-user-dropdown-link .fa-calendar-check,
+.dp-user-dropdown-link .fa-file-prescription { color: #1a5fc4; }
+.dp-user-dropdown-badge {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 4px 7px;
+  border-radius: 999px;
+  color: #fff;
+  white-space: nowrap;
+}
+.dp-user-dropdown-badge--sky { background: #3aa8f0; color: #04122b; }
+.dp-user-dropdown-badge--red { background: #e5484d; }

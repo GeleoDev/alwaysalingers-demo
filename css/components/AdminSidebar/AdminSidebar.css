@@ -1,0 +1,92 @@
+.admin-sidebar {
+  width: 220px;
+  max-width: 100%;
+  background: linear-gradient(180deg, #0c4a6e 0%, #075985 50%, #0a2a66 100%);
+  color: #ffffff;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  flex-shrink: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 2px 0 8px rgba(26, 95, 196, 0.2);
+}
+
+/* Custom scrollbar for sidebar navigation */
+.sidebar-nav-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-nav-container::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-nav-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+.sidebar-nav-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 991.98px) {
+  .admin-sidebar {
+    display: none;
+  }
+}
+
+.sidebar-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  flex-shrink: 0 !important;
+  flex-grow: 0 !important;
+  background: linear-gradient(180deg, #0c4a6e 0%, #075985 50%, #0a2a66 100%);
+  position: relative;
+  z-index: 10;
+  height: auto;
+  width: 100%;
+}
+
+.sidebar-nav-container {
+  flex: 1 1 0; /* Ocupa el espacio restante, base 0 para cálculo correcto */
+  overflow-y: auto;
+  overflow-x: hidden;
+  min-height: 0; /* Crítico para que el flex funcione */
+  height: 0; /* Inicializa en 0 para que flex calcule correctamente */
+  position: relative;
+  /* Asegurar que el scroll solo afecte este contenedor */
+}
+
+.sidebar-title {
+  font-size: 1.25rem;
+  letter-spacing: 0.5px;
+}
+
+.sidebar-link {
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: rgba(255, 255, 255, 0.85);
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.sidebar-link:hover {
+  transform: translateX(4px);
+  background: linear-gradient(90deg, rgba(26, 95, 196, 0.2) 0%, rgba(58, 168, 240, 0.2) 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(26, 95, 196, 0.2);
+}
+
+.sidebar-link.active {
+  background: linear-gradient(90deg, rgba(26, 95, 196, 0.35) 0%, rgba(58, 168, 240, 0.35) 100%);
+  color: #ffffff;
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.3), 0 2px 8px rgba(26, 95, 196, 0.3);
+  font-weight: 600;
+}
+
+
+/* Rework-1: grupo "Pacientes" y contador */
+.sidebar-group-label { margin: 14px 12px 6px; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .5); }
+.sidebar-badge { margin-left: auto; min-width: 22px; height: 22px; padding: 0 7px; border-radius: 11px; background: #3aa8f0; color: #04122b; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }

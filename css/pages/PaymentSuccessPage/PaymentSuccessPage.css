@@ -1,0 +1,218 @@
+.PS-page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+  min-height: calc(100vh - 180px);
+}
+
+.PS-panel {
+  box-sizing: border-box;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #e5ebf3;
+  border-radius: 20px;
+  box-shadow: 0 16px 40px rgba(10, 42, 102, 0.08);
+  padding: 1.5rem 1.25rem;
+}
+
+.PS-panel--center {
+  text-align: center;
+  color: #5b6b84;
+}
+
+.PS-error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.PS-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.PS-confirm {
+  min-width: 0;
+}
+
+.PS-icon {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #34d399 0%, #059669 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  box-shadow: 0 10px 24px rgba(5, 150, 105, 0.28);
+  margin-bottom: 1rem;
+}
+
+.PS-kicker {
+  margin: 0 0 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #059669;
+}
+
+.PS-title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #0a2a66;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+  margin: 0 0 0.65rem;
+}
+
+.PS-lead {
+  margin: 0 0 1.2rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #5b6b84;
+}
+
+.PS-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.PS-meta-item {
+  flex: 1 1 180px;
+  background: #f4f7fb;
+  border: 1px solid #e5ebf3;
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+}
+
+.PS-meta-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6a7a92;
+  margin-bottom: 0.25rem;
+}
+
+.PS-meta-value {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #0a2a66;
+  overflow-wrap: anywhere;
+}
+
+.PS-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.PS-nav-btn {
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.PS-home {
+  background: none;
+  border: none;
+  color: #5b6b84;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+.PS-home:hover {
+  color: #0a2a66;
+  text-decoration: underline;
+}
+
+.PS-wa {
+  box-sizing: border-box;
+  width: 100%;
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  border-radius: 16px;
+  padding: 1.25rem;
+}
+
+.PS-wa-top {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.PS-wa-badge {
+  width: 2.4rem;
+  height: 2.4rem;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: #25d366;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.PS-wa-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.PS-wa-title {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #065f46;
+}
+
+.PS-wa-text {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #047857;
+}
+
+@media (min-width: 900px) {
+  .PS-page {
+    padding: 2.75rem 2rem 4rem;
+  }
+
+  .PS-panel {
+    padding: 2.25rem 2.25rem;
+  }
+
+  .PS-grid {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 2rem;
+  }
+
+  .PS-confirm {
+    flex: 1 1 0;
+  }
+
+  .PS-wa {
+    flex: 0 0 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .PS-title {
+    font-size: 2rem;
+  }
+}

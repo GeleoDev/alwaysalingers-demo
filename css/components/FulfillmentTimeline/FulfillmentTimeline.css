@@ -1,0 +1,142 @@
+.FT-terminal {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.FT-terminal--cancelled {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.FT-terminal--failed {
+  background: #fff7ed;
+  color: #c2410c;
+  border: 1px solid #fed7aa;
+}
+
+.FT-wrap {
+  margin-top: 0.75rem;
+  padding: 1rem;
+  background: #f4f7fb;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.FT-steps {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.25rem;
+  position: relative;
+}
+
+.FT-step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  min-width: 0;
+}
+
+.FT-step-marker {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  background: #e5ebf3;
+  color: #5b6b84;
+  z-index: 1;
+}
+
+.FT-step--done .FT-step-marker,
+.FT-step--current .FT-step-marker {
+  background: #1a5fc4;
+  color: #fff;
+}
+
+.FT-step--upcoming .FT-step-marker {
+  background: #eef2f7;
+  color: #6a7a92;
+}
+
+.FT-step-label {
+  margin-top: 0.35rem;
+  font-size: 0.68rem;
+  line-height: 1.2;
+  color: #45556f;
+  font-weight: 500;
+}
+
+.FT-step--current .FT-step-label {
+  color: #0a2a66;
+  font-weight: 600;
+}
+
+.FT-step-line {
+  display: none;
+}
+
+.FT-tracking {
+  margin-top: 0.85rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed #d3deec;
+  font-size: 0.85rem;
+}
+
+.FT-tracking-label {
+  display: block;
+  color: #5b6b84;
+  margin-bottom: 0.2rem;
+}
+
+.FT-tracking code {
+  font-size: 0.85rem;
+  color: #0a2a66;
+}
+
+.FT-events {
+  list-style: none;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  border-top: 1px dashed #d3deec;
+  padding-top: 0.65rem;
+}
+
+.FT-event {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.4rem 0;
+  font-size: 0.8rem;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.FT-event:last-child {
+  border-bottom: none;
+}
+
+.FT-event-time {
+  color: #5b6b84;
+  font-size: 0.72rem;
+}
+
+.FT-event-desc {
+  color: #22324d;
+}
+
+@media (min-width: 640px) {
+  .FT-step-label {
+    font-size: 0.75rem;
+  }
+}

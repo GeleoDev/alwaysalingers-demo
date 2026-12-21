@@ -1,0 +1,138 @@
+/**
+ * Cursos Boutic — Fundamentos: complementos sobre CoursesDetallePage.css
+ * (tokens: --primary, --neutral-*, --bg-* de landing-variables.css)
+ */
+
+a.course-detail-buy-btn {
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.boutic-prose-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--neutral-600);
+  line-height: 1.65;
+}
+
+.boutic-prose-list li {
+  margin-bottom: 0.45rem;
+}
+
+.boutic-prose-list.compact li {
+  margin-bottom: 0.3rem;
+}
+
+.boutic-inline-heading {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--secondary);
+  margin: 1.25rem 0 0.5rem;
+}
+
+.boutic-inline-heading:first-child {
+  margin-top: 0;
+}
+
+.boutic-feature-stack {
+  align-items: flex-start;
+}
+
+.boutic-feature-stack strong {
+  display: block;
+  color: var(--neutral-800);
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.boutic-feature-stack p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--neutral-600);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.boutic-features-software {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .boutic-features-software {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.boutic-day-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .boutic-day-split {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.boutic-day-card {
+  padding: 1.25rem;
+  background: var(--bg-primary);
+  border-radius: 12px;
+  border: 1px solid var(--neutral-200);
+}
+
+.boutic-day-title {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--neutral-800);
+}
+
+.boutic-muted-panel {
+  padding: 1.25rem;
+  background: var(--bg-primary);
+  border-radius: 12px;
+  border: 1px dashed var(--neutral-300);
+}
+
+.boutic-muted-panel .course-detail-section-title {
+  margin-top: 0;
+}
+
+.course-detail-price-section.boutic-sidebar-intro {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 1rem;
+}
+
+.course-detail-price-section.boutic-sidebar-intro::after {
+  display: none;
+}
+
+.boutic-sidebar-kicker {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--neutral-600);
+  margin: 0 0 0.35rem;
+}
+
+.boutic-sidebar-lead {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--neutral-600);
+  line-height: 1.55;
+}
+
+.boutic-sidebar-card .course-detail-price-section {
+  margin-bottom: 1rem;
+}
+
+/* Palabra corta en bloque de estadísticas (tercera columna) */
+.boutic-stat-word {
+  font-size: 1.35rem !important;
+  letter-spacing: -0.02em;
+}

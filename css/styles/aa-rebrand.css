@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Always Aligners · Capa global del rebranding (Rework-1)
+   Lleva las pantallas que todavía usan Bootstrap y estilos viejos a la
+   estética nueva (azul, tarjetas blancas redondeadas, Montserrat + Source
+   Sans 3). Los tokens vienen de aa-theme.css.
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+:root {
+  --bs-primary: #1a5fc4;
+  --bs-primary-rgb: 26, 95, 196;
+  --bs-info: #3aa8f0;
+  --bs-info-rgb: 58, 168, 240;
+  --bs-link-color: #1a5fc4;
+  --bs-link-color-rgb: 26, 95, 196;
+  --bs-link-hover-color: #0a2a66;
+  --bs-link-hover-color-rgb: 10, 42, 102;
+  --bs-body-color: #22324d;
+  --bs-body-font-family: 'Source Sans 3', system-ui, sans-serif;
+  --bs-border-color: #e5ebf3;
+  --bs-border-radius: 10px;
+  --bs-border-radius-lg: 18px;
+  --bs-focus-ring-color: rgba(26, 95, 196, .25);
+}
+
+body { color: #22324d; }
+
+/* ---------- Botones Bootstrap ---------- */
+.btn { border-radius: 10px; font-weight: 700; }
+.btn-primary {
+  --bs-btn-bg: #1a5fc4; --bs-btn-border-color: #1a5fc4;
+  --bs-btn-hover-bg: #0a2a66; --bs-btn-hover-border-color: #0a2a66;
+  --bs-btn-active-bg: #06183d; --bs-btn-active-border-color: #06183d;
+  --bs-btn-disabled-bg: #e9eef5; --bs-btn-disabled-border-color: #e9eef5; --bs-btn-disabled-color: #6a7a92;
+  --bs-btn-focus-shadow-rgb: 26, 95, 196;
+}
+.btn-outline-primary {
+  --bs-btn-color: #0a2a66; --bs-btn-border-color: #0a2a66;
+  --bs-btn-hover-bg: #eaf1fa; --bs-btn-hover-color: #0a2a66; --bs-btn-hover-border-color: #0a2a66;
+  --bs-btn-active-bg: #eaf1fa; --bs-btn-active-color: #0a2a66; --bs-btn-active-border-color: #0a2a66;
+  --bs-btn-focus-shadow-rgb: 26, 95, 196;
+}
+.btn-info { --bs-btn-bg: #3aa8f0; --bs-btn-border-color: #3aa8f0; --bs-btn-color: #04122b; --bs-btn-hover-bg: #1a5fc4; --bs-btn-hover-border-color: #1a5fc4; --bs-btn-hover-color: #fff; }
+.btn-secondary { --bs-btn-bg: #fff; --bs-btn-color: #0a2a66; --bs-btn-border-color: #c9d6e8; --bs-btn-hover-bg: #eaf1fa; --bs-btn-hover-color: #0a2a66; --bs-btn-hover-border-color: #1a5fc4; }
+
+/* ---------- Tarjetas, badges, formularios ---------- */
+.card { border-color: #e5ebf3; border-radius: 18px; }
+.card > .card-header:first-child { border-radius: 18px 18px 0 0; }
+.badge { border-radius: 999px; font-weight: 700; }
+.bg-primary { background-color: #1a5fc4 !important; }
+.text-primary { color: #1a5fc4 !important; }
+.bg-info { background-color: #eaf1fa !important; color: #1a5fc4 !important; }
+.form-control, .form-select { border: 1.5px solid #c9d6e8; border-radius: 10px; color: #22324d; }
+.form-control:focus, .form-select:focus { border-color: #1a5fc4; box-shadow: 0 0 0 3px rgba(26, 95, 196, .15); }
+.form-check-input:checked { background-color: #1a5fc4; border-color: #1a5fc4; }
+.form-label { font-weight: 700; color: #0a2a66; }
+.nav-pills .nav-link.active { background-color: #1a5fc4; }
+.nav-tabs .nav-link.active { color: #0a2a66; border-bottom-color: #1a5fc4; }
+.page-link { color: #1a5fc4; }
+.active > .page-link, .page-link.active { background-color: #1a5fc4; border-color: #1a5fc4; }
+.progress-bar { background-color: #1a5fc4; }
+.spinner-border.text-primary { color: #1a5fc4 !important; }
+.modal-content { border: 0; border-radius: 20px; box-shadow: 0 30px 80px rgba(6, 24, 61, .35); }
+.alert-info { background: #eaf1fa; border-color: #cfe0f5; color: #0a2a66; }
+.table > thead th { color: #0a2a66; }
+
+/* ---------- Títulos con degradé de texto: quedan en azul marino sólido ---------- */
+h1[class], h2[class] { letter-spacing: -0.01em; }
+
+::selection { background: #cfe0f5; color: #0a2a66; }

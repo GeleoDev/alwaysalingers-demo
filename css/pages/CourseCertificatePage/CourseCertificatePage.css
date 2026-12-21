@@ -1,0 +1,282 @@
+/* Certificado Always Aligners — paleta: oro #C5A059, gris #706F6F, negro */
+
+.cert-page {
+  min-height: calc(100vh - 120px);
+  padding: 1.5rem 1rem 3rem;
+  background: #fafafa;
+}
+
+.cert-page--loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: #706f6f;
+}
+
+.cert-toolbar {
+  max-width: 960px;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.cert-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.25rem;
+  border-radius: 0.35rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cert-btn--ghost {
+  background: #fff;
+  color: #1a1a1a;
+  border: 1px solid rgba(197, 160, 89, 0.45);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.cert-btn--ghost:hover {
+  background: #fffefb;
+}
+
+.cert-btn--primary {
+  background: #c5a059;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(197, 160, 89, 0.35);
+}
+
+.cert-btn--primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(197, 160, 89, 0.45);
+}
+
+.cert-frame {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #c5a059;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.06),
+    0 12px 28px -10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.cert-frame-inner {
+  position: relative;
+  padding: 3rem 2.75rem 3.25rem;
+  text-align: center;
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+@media (min-width: 768px) {
+  .cert-frame-inner {
+    padding: 3.5rem 3.5rem 3.5rem;
+  }
+}
+
+.cert-header {
+  margin-bottom: 0;
+}
+
+.cert-brand {
+  margin: 0;
+  padding: 0 0.5rem 0.5rem;
+  font-size: clamp(1.1rem, 3vw, 1.45rem);
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #c5a059;
+  line-height: 1.35;
+}
+
+.cert-lead {
+  margin: 1.5rem 0 0;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  color: #706f6f;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.cert-body {
+  margin: 0 auto;
+  max-width: 38rem;
+  font-size: clamp(1rem, 2.1vw, 1.15rem);
+  color: #706f6f;
+  line-height: 1.75;
+  font-weight: 400;
+}
+
+.cert-name {
+  font-weight: 700;
+  color: #000;
+}
+
+.cert-course-title {
+  font-weight: 700;
+  font-style: italic;
+  color: #000;
+}
+
+.cert-filler {
+  margin: 1.35rem auto 0;
+  max-width: 40rem;
+  font-size: clamp(0.92rem, 1.85vw, 1.02rem);
+  color: #706f6f;
+  line-height: 1.72;
+  font-weight: 400;
+  text-align: center;
+}
+
+.cert-date {
+  font-size: 0.9rem;
+  color: #706f6f;
+  margin: 2rem 0 0;
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.cert-date--inline {
+  margin-top: 2.25rem;
+}
+
+.cert-date-label {
+  color: #8a8989;
+  font-weight: 500;
+}
+
+.cert-sign-block {
+  margin-top: 2.75rem;
+}
+
+.cert-signature-script {
+  display: inline-block;
+  margin: 0 0 0.35rem;
+  font-family: 'Brittany Signature', 'Brush Script MT', cursive;
+  font-size: clamp(1.85rem, 4.5vw, 2.25rem);
+  font-weight: 400;
+  color: #000;
+  line-height: 1.2;
+  text-decoration: underline;
+  text-decoration-color: #c5a059;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.cert-signature-print {
+  margin: 0 0 0.5rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 0.95rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.cert-signature-creds {
+  margin: 0;
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(0.8rem, 1.6vw, 0.9rem);
+  color: #706f6f;
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body.cert-printing .dp-navbar,
+  body.cert-printing .no-print,
+  body.cert-printing footer {
+    display: none !important;
+  }
+
+  body.cert-printing .app-shell main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  body.cert-printing #main-content {
+    padding: 0 !important;
+  }
+
+  .cert-page {
+    min-height: auto;
+    padding: 0;
+    background: #fff;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cert-frame {
+    box-shadow: none;
+    max-width: none;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cert-frame-inner {
+    padding: 1.5rem 1.75rem 1.5rem 2rem !important;
+  }
+
+  .cert-brand {
+    font-size: 1.02rem !important;
+    line-height: 1.3 !important;
+    letter-spacing: 0.16em !important;
+  }
+
+  .cert-lead {
+    font-size: 0.95rem !important;
+    margin-top: 1rem !important;
+  }
+
+  .cert-body {
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+    max-width: none !important;
+  }
+
+  .cert-filler {
+    font-size: 0.86rem !important;
+    line-height: 1.58 !important;
+    margin-top: 0.85rem !important;
+    max-width: none !important;
+  }
+
+  .cert-date {
+    font-size: 0.82rem !important;
+    margin-top: 1.35rem !important;
+  }
+
+  .cert-sign-block {
+    margin-top: 1.75rem !important;
+  }
+
+  .cert-signature-script {
+    font-size: 1.65rem !important;
+  }
+
+  .cert-signature-print {
+    font-size: 0.82rem !important;
+  }
+
+  .cert-signature-creds {
+    font-size: 0.78rem !important;
+  }
+}

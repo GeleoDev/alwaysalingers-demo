@@ -1,0 +1,439 @@
+/* ========================================
+   FOOTER MODERN - DENTALPRO
+   Diseño ultra compacto con colores claros verde-celeste
+   ======================================== */
+
+.footer-modern {
+  background: linear-gradient(135deg, #f3f8ff 0%, #f3f8ff 100%);
+  color: var(--neutral-800);
+  margin-top: 2rem;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(26, 95, 196, 0.15);
+}
+
+.footer-modern::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(26, 95, 196, 0.2), transparent);
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ========================================
+   MAIN CONTENT
+   ======================================== */
+
+.footer-main {
+  padding: 1rem 0 0.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1.2fr 1.5fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+/* ========================================
+   BRAND SECTION
+   ======================================== */
+
+.footer-brand-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.footer-logo-wrapper {
+  margin-bottom: 0.15rem;
+}
+
+.footer-logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin: 0 0 0.15rem 0;
+  background: linear-gradient(135deg, #1a5fc4 0%, #0a2a66 50%, #3aa8f0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.02em;
+}
+
+.footer-tagline {
+  font-size: 0.75rem;
+  color: var(--neutral-700);
+  margin: 0;
+  font-weight: 500;
+}
+
+.footer-description {
+  color: var(--neutral-600);
+  font-size: 0.7rem;
+  line-height: 1.4;
+  margin: 0.15rem 0;
+}
+
+.footer-badges {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin-top: 0.35rem;
+}
+
+.footer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: rgba(26, 95, 196, 0.12);
+  color: var(--neutral-700);
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  border: 1px solid rgba(26, 95, 196, 0.25);
+  transition: all 0.2s ease;
+}
+
+.footer-badge:hover {
+  background: rgba(26, 95, 196, 0.2);
+  transform: translateY(-1px);
+}
+
+.footer-badge i {
+  font-size: 0.7rem;
+}
+
+/* ========================================
+   SECTIONS
+   ======================================== */
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-section-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #0a2a66 !important;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.01em;
+}
+
+/* ========================================
+   LINKS
+   ======================================== */
+
+.footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.footer-links-list li {
+  margin: 0;
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--neutral-700);
+  text-decoration: none;
+  font-size: 0.75rem;
+  padding: 0.25rem 0;
+  transition: all 0.2s ease;
+  position: relative;
+  font-weight: 500;
+}
+
+.footer-link i {
+  font-size: 0.7rem;
+  width: 14px;
+  text-align: center;
+  color: #0a2a66;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: var(--primary);
+  transform: translateX(2px);
+}
+
+.footer-link:hover i {
+  color: #1a5fc4;
+}
+
+.footer-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1.5px;
+  background: #1a5fc4;
+  transition: width 0.3s ease;
+}
+
+.footer-link:hover::after {
+  width: 100%;
+}
+
+/* ========================================
+   CONTACT
+   ======================================== */
+
+.footer-contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.75rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.footer-contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--neutral-700);
+  font-size: 0.75rem;
+  margin: 0;
+  font-weight: 500;
+}
+
+.footer-contact-list li i {
+  color: #1a5fc4;
+  font-size: 0.75rem;
+  width: 16px;
+  text-align: center;
+}
+
+/* ========================================
+   SOCIAL LINKS
+   ======================================== */
+
+.footer-social {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+}
+
+.social-link {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(26, 95, 196, 0.12);
+  color: var(--neutral-700);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(26, 95, 196, 0.25);
+  font-weight: 600;
+}
+
+.social-link:hover {
+  background: #1a5fc4;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(26, 95, 196, 0.3);
+  border-color: transparent;
+}
+
+.social-link i {
+  font-size: 0.75rem;
+}
+
+/* ========================================
+   BOTTOM BAR
+   ======================================== */
+
+.footer-bottom {
+  border-top: 1px solid rgba(26, 95, 196, 0.15);
+  padding: 0.5rem 0;
+  margin-top: 0.5rem;
+}
+
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.footer-copyright {
+  color: var(--neutral-700);
+  font-size: 0.75rem;
+  margin: 0;
+  font-weight: 500;
+}
+
+.footer-legal-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.footer-legal-link {
+  color: var(--neutral-700);
+  text-decoration: none;
+  font-size: 0.75rem;
+  transition: color 0.2s ease;
+  font-weight: 500;
+}
+
+.footer-legal-link:hover {
+  color: #1a5fc4;
+}
+
+.footer-separator {
+  color: var(--neutral-500);
+  font-size: 0.75rem;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 1200px) {
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 0.75rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  .footer-brand-section {
+    grid-column: 1 / -1;
+  }
+
+  .footer-main {
+    padding: 0.75rem 0 0.4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 0 1rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .footer-brand-section {
+    grid-column: 1;
+  }
+
+  .footer-main {
+    padding: 0.75rem 0 0.4rem;
+  }
+
+  .footer-logo {
+    font-size: 1.15rem;
+  }
+
+  .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+
+  .footer-legal-links {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    padding: 0 1rem;
+  }
+
+  .footer-main {
+    padding: 0.65rem 0 0.35rem;
+  }
+
+  .footer-logo {
+    font-size: 1.1rem;
+  }
+
+  .footer-section-title {
+    font-size: 0.8rem;
+  }
+
+  .footer-link,
+  .footer-contact-list li {
+    font-size: 0.7rem;
+  }
+
+  .social-link {
+    width: 26px;
+    height: 26px;
+  }
+
+  .footer-badges {
+    gap: 0.3rem;
+  }
+
+  .footer-badge {
+    font-size: 0.65rem;
+    padding: 0.2rem 0.5rem;
+  }
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.footer-section {
+  animation: fadeInUp 0.4s ease-out;
+}
+
+.footer-section:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.footer-section:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.footer-section:nth-child(3) {
+  animation-delay: 0.15s;
+}
+
+.footer-section:nth-child(4) {
+  animation-delay: 0.2s;
+}

@@ -1,0 +1,339 @@
+/* AdminProfesorDetallePage - CSS Puro sin Bootstrap para layout */
+
+/* Container */
+.APDP-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .APDP-container {
+    padding: 1rem;
+  }
+}
+
+/* Header */
+.APDP-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(10, 42, 102, 0.1);
+}
+
+@media (min-width: 992px) {
+  .APDP-header {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+}
+
+.APDP-header-content {
+  flex: 1;
+}
+
+.APDP-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  background: transparent;
+  border: none;
+  color: #1a5fc4;
+  font-size: 0.9375rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.APDP-back-button:hover {
+  color: #1a5fc4;
+  text-decoration: underline;
+}
+
+.APDP-back-button i {
+  font-size: 1.125rem;
+}
+
+.APDP-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0a2a66;
+  margin: 0 0 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.APDP-title i {
+  font-size: 2rem;
+  color: #1a5fc4;
+}
+
+.APDP-subtitle {
+  font-size: 1rem;
+  color: #5b6b84;
+  margin: 0;
+}
+
+.APDP-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Action Buttons */
+.APDP-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.APDP-action-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.APDP-action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.APDP-action-btn-danger {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+/* Profesor Card */
+.APDP-profesor-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(10, 42, 102, 0.08);
+  margin-bottom: 2rem;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Image Section */
+.APDP-profesor-image-section {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  background: linear-gradient(135deg, #eef2f7 0%, #e5ebf3 100%);
+  overflow: hidden;
+}
+
+.APDP-profesor-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.APDP-profesor-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #6a7a92;
+}
+
+.APDP-profesor-image-placeholder i {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  color: #d3deec;
+}
+
+.APDP-profesor-image-placeholder p {
+  font-size: 1.125rem;
+  margin: 0;
+}
+
+.APDP-profesor-image-overlay {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 10;
+}
+
+.APDP-profesor-image-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  background: #ffffff;
+  border: 1px solid rgba(10, 42, 102, 0.1);
+  border-radius: 0.5rem;
+  color: #0a2a66;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.APDP-profesor-image-button:hover {
+  background: #f4f7fb;
+  border-color: rgba(10, 42, 102, 0.2);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.APDP-profesor-image-button i {
+  font-size: 1rem;
+}
+
+/* Content Section */
+.APDP-profesor-content {
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 992px) {
+  .APDP-profesor-content {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2.5rem;
+  }
+}
+
+/* Field Items */
+.APDP-field-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.APDP-field-full-width {
+  grid-column: 1 / -1;
+}
+
+.APDP-field-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.APDP-field-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #5b6b84;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.APDP-field-edit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  background: transparent;
+  border: 1px solid #e5ebf3;
+  border-radius: 0.375rem;
+  color: #1a5fc4;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+}
+
+.APDP-field-edit-btn:hover {
+  background: #eef2f7;
+  border-color: #d3deec;
+  color: #1a5fc4;
+}
+
+.APDP-field-value {
+  padding: 0.875rem 1rem;
+  background: #f4f7fb;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  color: #0a2a66;
+  font-size: 1rem;
+  line-height: 1.5;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.APDP-field-edit {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.APDP-field-input,
+.APDP-field-textarea {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid #e5ebf3;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #0a2a66;
+  background: #ffffff;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.APDP-field-input:focus,
+.APDP-field-textarea:focus {
+  outline: none;
+  border-color: #1a5fc4;
+  box-shadow: 0 0 0 3px rgba(26, 95, 196, 0.1);
+}
+
+.APDP-field-textarea {
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.6;
+}
+
+/* Loading and Error States */
+.APDP-loading,
+.APDP-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+  padding: 2rem;
+}
+
+.APDP-loading p,
+.APDP-error p {
+  margin-top: 1rem;
+  color: #5b6b84;
+}
+
+.APDP-error h2 {
+  color: #0a2a66;
+  margin-bottom: 0.5rem;
+}
+

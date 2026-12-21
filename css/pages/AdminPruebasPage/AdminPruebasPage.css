@@ -1,0 +1,398 @@
+/* Contenedor centrado: evita bandas vacías y columnas demasiado angostas */
+.admin-pruebas-max {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.admin-pruebas-header {
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(10, 42, 102, 0.06);
+  margin-bottom: 1.25rem;
+}
+
+.admin-pruebas-header-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-right: 0.5rem;
+  border-radius: 0.65rem;
+  background: linear-gradient(135deg, #0a2a66, #312e81);
+  color: #fff;
+  font-size: 1.2rem;
+  vertical-align: middle;
+}
+
+.admin-pruebas-badge {
+  display: inline-block;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: rgba(10, 42, 102, 0.12);
+  color: #0a2a66;
+}
+
+/* Barra de pestañas tipo “herramienta” */
+.admin-pruebas-tabbar-wrap {
+  margin-bottom: 1.75rem;
+}
+
+.admin-pruebas-tabs.nav-pills .nav-link {
+  border-radius: 0.75rem;
+  padding: 0.65rem 1.25rem;
+  font-weight: 600;
+  color: #45556f;
+  background: #fff;
+  border: 1px solid rgba(10, 42, 102, 0.08);
+  box-shadow: 0 1px 2px rgba(10, 42, 102, 0.04);
+}
+
+.admin-pruebas-tabs.nav-pills .nav-link:hover {
+  color: #0a2a66;
+  border-color: rgba(10, 42, 102, 0.25);
+}
+
+.admin-pruebas-tabs.nav-pills .nav-link.active {
+  color: #fff;
+  background: linear-gradient(135deg, #0a2a66, #312e81);
+  border-color: transparent;
+  box-shadow: 0 6px 20px rgba(10, 42, 102, 0.28);
+}
+
+.admin-pruebas-tab-link {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.admin-pruebas-tab-hint {
+  margin-left: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.admin-pruebas-tabs.nav-pills .nav-link.active .admin-pruebas-tab-hint {
+  opacity: 0.92;
+}
+
+/* Paneles (reemplazan Cards apiladas) */
+.admin-pruebas-panel {
+  background: #fff;
+  border: 1px solid rgba(10, 42, 102, 0.08);
+  border-radius: 1rem;
+  box-shadow: 0 12px 40px rgba(10, 42, 102, 0.06);
+  padding: 1.35rem 1.5rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-pruebas-panel--search {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f7fb 100%);
+}
+
+.admin-pruebas-panel-head {
+  margin-bottom: 1.15rem;
+}
+
+.admin-pruebas-panel-head--row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.admin-pruebas-panel-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0a2a66;
+  margin: 0;
+}
+
+.admin-pruebas-panel-lead {
+  font-size: 0.9rem;
+  color: #5b6b84;
+  margin: 0.35rem 0 0;
+  max-width: 42rem;
+  line-height: 1.5;
+}
+
+.admin-pruebas-search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .admin-pruebas-search-form {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 1rem;
+  }
+}
+
+.admin-pruebas-search-field {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-pruebas-input {
+  border-radius: 0.65rem;
+  border-color: rgba(10, 42, 102, 0.12);
+}
+
+.admin-pruebas-search-actions {
+  flex-shrink: 0;
+}
+
+.admin-pruebas-btn-search {
+  min-width: 11rem;
+  border-radius: 0.65rem;
+  font-weight: 600;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.letter-spacing-tight {
+  letter-spacing: 0.04em;
+}
+
+/* Destinatario */
+.admin-pruebas-recipient {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  padding: 1rem 1.1rem;
+  border-radius: 0.85rem;
+  background: #fff;
+  border: 1px solid rgba(22, 163, 74, 0.25);
+  box-shadow: inset 0 0 0 1px rgba(22, 163, 74, 0.06);
+}
+
+.admin-pruebas-recipient-avatar {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: #fff;
+  background: linear-gradient(135deg, #06183d, #0a2a66);
+  flex-shrink: 0;
+}
+
+.admin-pruebas-recipient-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  color: #059669;
+  margin-bottom: 0.15rem;
+}
+
+.admin-pruebas-recipient-name {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #0a2a66;
+}
+
+.admin-pruebas-recipient-email {
+  color: #22324d;
+  font-size: 0.95rem;
+}
+
+.admin-pruebas-recipient-id {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-size: 0.75rem;
+  color: #5b6b84;
+  font-family: ui-monospace, monospace;
+}
+
+.admin-pruebas-empty-hint {
+  margin-top: 1.1rem;
+  font-size: 0.9rem;
+  padding: 0.85rem 1rem;
+  border-radius: 0.65rem;
+  background: rgba(148, 163, 184, 0.12);
+}
+
+/* Lista de plantillas: filas horizontales, texto legible */
+.admin-pruebas-template-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.admin-pruebas-template-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.1rem 1.15rem;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(10, 42, 102, 0.08);
+  background: #fafbfc;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+@media (min-width: 768px) {
+  .admin-pruebas-template-tile {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.25rem;
+  }
+}
+
+.admin-pruebas-template-tile:hover {
+  border-color: rgba(10, 42, 102, 0.22);
+  box-shadow: 0 8px 28px rgba(10, 42, 102, 0.08);
+}
+
+.admin-pruebas-template-icon {
+  flex-shrink: 0;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  color: #0a2a66;
+  background: rgba(10, 42, 102, 0.1);
+}
+
+.admin-pruebas-template-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-pruebas-template-pill {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #4338ca;
+  background: rgba(67, 56, 202, 0.1);
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  margin-bottom: 0.35rem;
+}
+
+.admin-pruebas-template-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #0a2a66;
+  margin: 0 0 0.35rem;
+  line-height: 1.35;
+}
+
+.admin-pruebas-template-desc {
+  font-size: 0.9rem;
+  color: #5b6b84;
+  margin: 0;
+  line-height: 1.55;
+}
+
+.admin-pruebas-template-action {
+  flex-shrink: 0;
+}
+
+.admin-pruebas-btn-send {
+  border-radius: 0.65rem;
+  font-weight: 600;
+  padding: 0.5rem 1.1rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 767.98px) {
+  .admin-pruebas-btn-send {
+    width: 100%;
+    white-space: normal;
+  }
+
+  .admin-pruebas-template-action {
+    width: 100%;
+  }
+}
+
+/* Asignar curso (pestaña Producto) */
+.admin-pruebas-panel--grant {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f7fb 100%);
+}
+
+.admin-pruebas-grant-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .admin-pruebas-grant-row {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 1.25rem;
+  }
+}
+
+.admin-pruebas-grant-select {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-pruebas-grant-action {
+  flex-shrink: 0;
+}
+
+.admin-pruebas-btn-grant {
+  min-width: 11rem;
+  border-radius: 0.65rem;
+  font-weight: 600;
+}
+
+@media (max-width: 767.98px) {
+  .admin-pruebas-btn-grant {
+    width: 100%;
+  }
+}
+
+/* Pestaña Envío: datos_pedidos (prueba) */
+.admin-pruebas-panel--envio {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f7fb 100%);
+}
+
+.admin-pruebas-envio-card .card-body {
+  max-width: 52rem;
+}
+
+.admin-pruebas-envio-order-input {
+  max-width: 12rem;
+}
+
+.admin-pruebas-envio-meta code {
+  font-size: 0.85em;
+}
+
+.admin-pruebas-envio-json summary {
+  cursor: pointer;
+}
+
+.admin-pruebas-envio-pre {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  font-size: 0.75rem;
+  background: #0a2a66;
+  color: #e5ebf3;
+  border-radius: 6px;
+  overflow: auto;
+  max-height: 280px;
+}

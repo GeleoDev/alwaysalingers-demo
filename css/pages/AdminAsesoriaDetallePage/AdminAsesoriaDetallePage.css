@@ -1,0 +1,374 @@
+/* AdminAsesoriaDetallePage - CSS Puro sin Bootstrap para layout */
+
+/* Container */
+.AADP-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .AADP-container {
+    padding: 1rem;
+  }
+}
+
+/* Header */
+.AADP-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(10, 42, 102, 0.1);
+}
+
+@media (min-width: 992px) {
+  .AADP-header {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+}
+
+.AADP-header-content {
+  flex: 1;
+}
+
+.AADP-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  background: transparent;
+  border: none;
+  color: #1a5fc4;
+  font-size: 0.9375rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.AADP-back-button:hover {
+  color: #1a5fc4;
+  text-decoration: underline;
+}
+
+.AADP-back-button i {
+  font-size: 1.125rem;
+}
+
+.AADP-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0a2a66;
+  margin: 0 0 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.AADP-title i {
+  font-size: 2rem;
+  color: #1a5fc4;
+}
+
+.AADP-subtitle {
+  font-size: 1rem;
+  color: #5b6b84;
+  margin: 0;
+}
+
+.AADP-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Badges */
+.AADP-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.375rem 0.875rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.AADP-badge-success {
+  background: #10b981;
+  color: #ffffff;
+}
+
+.AADP-badge-secondary {
+  background: #5b6b84;
+  color: #ffffff;
+}
+
+/* Action Buttons */
+.AADP-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.AADP-action-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.AADP-action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.AADP-action-btn-danger {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+/* Asesoria Card */
+.AADP-asesoria-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(10, 42, 102, 0.08);
+  margin-bottom: 2rem;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Profesor Section */
+.AADP-profesor-section {
+  display: flex;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, rgba(26, 95, 196, 0.05) 0%, rgba(10, 42, 102, 0.03) 100%);
+  border-bottom: 1px solid rgba(10, 42, 102, 0.08);
+}
+
+@media (max-width: 768px) {
+  .AADP-profesor-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.AADP-profesor-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.AADP-profesor-info {
+  flex: 1;
+}
+
+.AADP-profesor-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0a2a66;
+  margin: 0 0 0.5rem 0;
+}
+
+.AADP-profesor-specialty {
+  font-size: 1rem;
+  color: #1a5fc4;
+  font-weight: 500;
+  margin: 0 0 0.75rem 0;
+}
+
+.AADP-profesor-description {
+  font-size: 0.9375rem;
+  color: #5b6b84;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Content Section */
+.AADP-asesoria-content {
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 992px) {
+  .AADP-asesoria-content {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2.5rem;
+  }
+}
+
+/* Field Items */
+.AADP-field-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.AADP-field-full-width {
+  grid-column: 1 / -1;
+}
+
+.AADP-field-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.AADP-field-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #5b6b84;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.AADP-field-edit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  background: transparent;
+  border: 1px solid #e5ebf3;
+  border-radius: 0.375rem;
+  color: #1a5fc4;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+}
+
+.AADP-field-edit-btn:hover {
+  background: #eef2f7;
+  border-color: #d3deec;
+  color: #1a5fc4;
+}
+
+.AADP-field-value {
+  padding: 0.875rem 1rem;
+  background: #f4f7fb;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  color: #0a2a66;
+  font-size: 1rem;
+  line-height: 1.5;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.AADP-field-value-price {
+  font-weight: 600;
+  color: #10b981;
+  font-size: 1.125rem;
+}
+
+.AADP-link {
+  color: #1a5fc4;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  word-break: break-all;
+}
+
+.AADP-link:hover {
+  color: #1a5fc4;
+  text-decoration: underline;
+}
+
+.AADP-field-edit {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.AADP-field-input,
+.AADP-field-textarea,
+.AADP-field-select {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid #e5ebf3;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #0a2a66;
+  background: #ffffff;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.AADP-field-input:focus,
+.AADP-field-textarea:focus,
+.AADP-field-select:focus {
+  outline: none;
+  border-color: #1a5fc4;
+  box-shadow: 0 0 0 3px rgba(26, 95, 196, 0.1);
+}
+
+.AADP-field-textarea {
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.6;
+}
+
+.AADP-field-select {
+  cursor: pointer;
+}
+
+/* Loading and Error States */
+.AADP-loading,
+.AADP-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+  padding: 2rem;
+}
+
+.AADP-loading p,
+.AADP-error p {
+  margin-top: 1rem;
+  color: #5b6b84;
+}
+
+.AADP-error h2 {
+  color: #0a2a66;
+  margin-bottom: 0.5rem;
+}
+
+.AADP-field-note {
+  display: block;
+  font-size: 0.75rem;
+  color: #6a7a92;
+  font-style: italic;
+  margin-top: 0.25rem;
+}
+

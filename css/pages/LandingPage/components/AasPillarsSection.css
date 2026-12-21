@@ -1,0 +1,377 @@
+/**
+ * Always Aligners System — layout: pilares + pirámide al lateral (desktop)
+ */
+
+.aas-section {
+  background: var(--bg-primary);
+}
+
+.aas-section__header {
+  text-align: center;
+  max-width: 52rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: var(--space-10);
+}
+
+.aas-section__eyebrow {
+  font-size: clamp(0.9rem, 2.2vw, 1.05rem);
+  font-weight: var(--font-semibold, 600);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--secondary);
+  margin: 0 0 var(--space-4);
+}
+
+.aas-section__title.section-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: clamp(2rem, 5.5vw, 3.35rem) !important;
+  line-height: 1.12;
+  text-align: center;
+  padding-bottom: var(--space-6);
+  margin-bottom: var(--space-8) !important;
+  border-bottom: 1px solid var(--neutral-200);
+}
+
+.aas-section__title-line {
+  display: block;
+  max-width: 100%;
+}
+
+.aas-section__title-accent {
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.aas-section__intro {
+  max-width: 42rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.aas-section__intro p {
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+  color: var(--neutral-600);
+  margin: 0 0 var(--space-4);
+}
+
+.aas-section__intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* —— Layout: lista + imagen lateral —— */
+/* DOM: ol primero, aside segundo. En desktop row → pilares a la izquierda, imagen a la derecha */
+.aas-pillars-layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  align-items: stretch;
+}
+
+.aas-pillars__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  order: 1;
+}
+
+.aas-pillars-layout__visual {
+  order: 2;
+  width: 100%;
+}
+
+/* Desktop: pilares izquierda, pirámide derecha (columna más ancha = imagen más grande) */
+@media (min-width: 1024px) {
+  .aas-pillars-layout {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: var(--space-8) var(--space-10);
+  }
+
+  .aas-pillars__list {
+    flex: 1;
+    min-width: 0;
+    order: 0;
+    gap: var(--space-3);
+  }
+
+  .aas-pillars-layout__visual {
+    flex: 0 0 clamp(260px, 32vw, 400px);
+    max-width: 420px;
+    width: auto;
+    order: 0;
+    position: sticky;
+    top: calc(var(--navbar-height, 4.75rem) + 1rem);
+    align-self: flex-start;
+  }
+}
+
+/* —— Cards compactas (menos altura) —— */
+.aas-pillar {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-xl);
+  border: var(--border-1) solid var(--neutral-200);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-4) var(--space-4) var(--space-4);
+  padding-left: calc(var(--space-4) + 4px);
+  transition: box-shadow var(--duration-300) var(--ease-in-out),
+    transform var(--duration-300) var(--ease-in-out);
+}
+
+.aas-pillar:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.aas-pillar__details:focus-within {
+  outline: 2px solid rgba(78, 215, 220, 0.4);
+  outline-offset: 2px;
+  border-radius: var(--radius-xl);
+}
+
+.aas-pillar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  border-radius: var(--radius-xl) 0 0 var(--radius-xl);
+  background: var(--pillar-accent, var(--primary));
+}
+
+.aas-pillar--tone-1 {
+  --pillar-accent: #e86324;
+}
+.aas-pillar--tone-2 {
+  --pillar-accent: #f5b813;
+}
+.aas-pillar--tone-3 {
+  --pillar-accent: #5db144;
+}
+.aas-pillar--tone-4 {
+  --pillar-accent: #2e9db0;
+}
+.aas-pillar--tone-5 {
+  --pillar-accent: #1a4b84;
+}
+
+/* Acordeón: animación de altura con grid (0fr → 1fr) */
+.aas-pillar__details {
+  width: 100%;
+  display: grid;
+  grid-template-rows: auto 0fr;
+  transition: grid-template-rows 0.38s cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+.aas-pillar__details[open] {
+  grid-template-rows: auto 1fr;
+}
+
+.aas-pillar__summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0 0 var(--space-3);
+  width: 100%;
+  list-style: none;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  border-bottom: 1px solid transparent;
+  margin-bottom: 0;
+  transition: padding-bottom 0.38s cubic-bezier(0.33, 1, 0.68, 1),
+    margin-bottom 0.38s cubic-bezier(0.33, 1, 0.68, 1),
+    border-bottom-color 0.38s cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+.aas-pillar__details:not([open]) .aas-pillar__summary {
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.aas-pillar__details[open] .aas-pillar__summary {
+  margin-bottom: var(--space-3);
+  border-bottom-color: var(--neutral-200);
+}
+
+.aas-pillar__summary::-webkit-details-marker {
+  display: none;
+}
+
+.aas-pillar__summary::marker {
+  content: '';
+}
+
+.aas-pillar__chevron {
+  margin-left: auto;
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--neutral-500);
+}
+
+.aas-pillar__chevron::before {
+  content: '';
+  width: 0.45rem;
+  height: 0.45rem;
+  border-style: solid;
+  border-color: currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  transition: transform var(--duration-200, 0.2s) var(--ease-in-out, ease);
+}
+
+.aas-pillar__details[open] .aas-pillar__chevron::before {
+  transform: rotate(-135deg);
+}
+
+.aas-pillar__step {
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-sm);
+  font-weight: var(--font-bold, 700);
+  color: #fff;
+  border-radius: var(--radius-full);
+  background: linear-gradient(145deg, var(--primary) 0%, var(--secondary) 100%);
+  box-shadow: var(--shadow-primary);
+}
+
+.aas-pillar__title {
+  margin: 0;
+  font-size: clamp(1rem, 2.5vw, 1.15rem);
+  font-weight: var(--font-bold, 700);
+  line-height: 1.2;
+  color: var(--neutral-800);
+}
+
+.aas-pillar__content {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.aas-pillar__content p {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--neutral-600);
+}
+
+.aas-pillar__content p:last-child {
+  margin-bottom: 0;
+}
+
+.aas-pillar__emphasis {
+  font-weight: var(--font-semibold, 600);
+  color: var(--neutral-700);
+}
+
+.aas-pillar__list {
+  margin: var(--space-2) 0 var(--space-2);
+  padding: 0;
+  list-style: none;
+  color: var(--neutral-600);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.aas-pillar__list li {
+  position: relative;
+  margin-bottom: var(--space-2);
+  padding-left: var(--space-5);
+}
+
+.aas-pillar__list li:last-child {
+  margin-bottom: 0;
+}
+
+.aas-pillar__list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.45em;
+  width: 0.35rem;
+  height: 0.35rem;
+  border-radius: var(--radius-full);
+  background: var(--pillar-accent, var(--primary));
+}
+
+.aas-pillar__list--spaced li {
+  margin-bottom: var(--space-2);
+}
+
+.aas-pillar__list strong {
+  color: var(--neutral-800);
+  font-weight: var(--font-semibold, 600);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aas-pillar__details {
+    transition: none;
+  }
+
+  .aas-pillar__summary {
+    transition: none;
+  }
+
+  .aas-pillar__chevron::before {
+    transition: none;
+  }
+}
+
+/* —— Imagen pirámide: neutra, sin marcos de color ni sombras llamativas —— */
+.aas-pyramid {
+  margin: 0;
+}
+
+.aas-pyramid--neutral {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+.aas-pyramid--neutral img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-md);
+  /* Sin filtro de color; solo la imagen tal cual */
+}
+
+.aas-pyramid__caption {
+  margin: var(--space-3) 0 0;
+  font-size: var(--text-xs);
+  color: var(--neutral-500);
+  line-height: 1.4;
+  text-align: center;
+}
+
+
+@media (min-width: 768px) {
+  .aas-section__title.section-title {
+    font-size: clamp(2.5rem, 4vw, 3.5rem) !important;
+  }
+}

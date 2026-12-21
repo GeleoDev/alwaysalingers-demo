@@ -1,0 +1,23 @@
+/* Rework-1: pie de página con el azul nuevo y el logo en blanco. */
+.footer-modern { background: #06183d !important; color: #b6c6de; border-top: 0; font-family: 'Source Sans 3', var(--font-primary); }
+.footer-modern::before, .footer-modern::after { display: none !important; }
+.footer-logo-img { width: 230px; max-width: 100%; height: auto; display: block; margin-bottom: 10px; }
+.footer-modern .footer-tagline,
+.footer-modern .footer-description,
+.footer-modern .footer-contact-list,
+.footer-modern .footer-contact-list span { color: #b6c6de !important; }
+.footer-modern .footer-section-title { color: #fff !important; font-family: 'Montserrat', sans-serif; background: none; -webkit-text-fill-color: #fff; }
+.footer-modern .footer-section-title::after { background: #3aa8f0 !important; }
+.footer-modern .footer-link,
+.footer-modern .footer-legal-link,
+.footer-modern .footer-copyright,
+.footer-modern .footer-separator { color: #b6c6de !important; }
+.footer-modern .footer-link:hover,
+.footer-modern .footer-legal-link:hover { color: #fff !important; }
+.footer-modern .footer-link i,
+.footer-modern .footer-contact-list i { color: #3aa8f0 !important; }
+.footer-modern .footer-badge { background: rgba(58, 168, 240, 0.12) !important; color: #9fd4fa !important; border-color: rgba(58, 168, 240, 0.3) !important; }
+.footer-modern .footer-badge i { color: #3aa8f0 !important; }
+.footer-modern .social-link { background: rgba(255, 255, 255, 0.08) !important; color: #fff !important; border-color: transparent !important; }
+.footer-modern .social-link:hover { background: #1a5fc4 !important; }
+.footer-modern .footer-bottom { border-top: 1px solid #1e355e !important; background: transparent !important; }
