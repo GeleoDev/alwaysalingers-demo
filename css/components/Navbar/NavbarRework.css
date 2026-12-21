@@ -56,3 +56,49 @@
 }
 .dp-user-dropdown-badge--sky { background: #3aa8f0; color: #04122b; }
 .dp-user-dropdown-badge--red { background: #e5484d; }
+
+/* El nombre va siempre en una línea; si es muy largo, se corta con puntos suspensivos. */
+.dp-user-btn { white-space: nowrap; }
+.dp-user-name {
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dp-navbar .btn-ingresar { white-space: nowrap; }
+
+/* Celular y tablet: logo a la izquierda; menú, carrito y usuario juntos a la derecha. */
+@media (max-width: 1023px) {
+  .dp-navbar-container { gap: 8px; }
+  .dp-navbar-logo--img { flex: 0 1 auto; min-width: 0; }
+  .dp-navbar-logo--img img { max-width: 100%; object-fit: contain; object-position: left center; }
+  .dp-mobile-menu-btn { margin-left: auto; }
+  .dp-navbar-actions { flex: 0 0 auto; }
+  .dp-navbar .btn-ingresar { width: auto; }
+  .dp-cart-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+  }
+  .dp-cart-badge { top: 0; right: 0; }
+}
+
+@media (max-width: 600px) {
+  .dp-user-name { max-width: 100px; }
+}
+
+@media (max-width: 480px) {
+  .dp-navbar-container { gap: 4px; }
+  .dp-navbar-logo--img img { height: 42px; }
+  .dp-navbar-actions { flex-direction: row; gap: 6px; }
+  .dp-user-btn { min-width: 0; padding: 10px 12px; }
+  /* El nombre no entra: queda para lectores de pantalla y se ve completo al abrir el menú. */
+  .dp-user-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    clip-path: inset(50%);
+  }
+}

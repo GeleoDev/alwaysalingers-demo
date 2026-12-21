@@ -98,7 +98,8 @@ export async function mockFetch(input, init = {}) {
   const method = init.method || (input instanceof Request ? input.method : 'GET');
   let body = init.body;
   if (body == null && input instanceof Request && method !== 'GET') body = await input.clone().text();
-  await latency();
+  // keepalive: el pedido tiene que completarse aunque la página se recargue enseguida (p. ej. cerrar sesión)
+  if (!init.keepalive) await latency();
   const res = await handleApi(method, url, body, init.headers || (input instanceof Request ? input.headers : undefined));
   if (res.__response) return res.__response;
   const isBlob = res.body instanceof Blob;
