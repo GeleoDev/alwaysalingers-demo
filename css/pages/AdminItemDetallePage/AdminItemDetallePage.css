@@ -837,3 +837,10 @@
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+/* Celular: los botones de cada sección van debajo del título */
+@media (max-width: 575.98px) {
+  .AIDP-section-header { flex-wrap: wrap; padding: 1.25rem 1rem; }
+  .AIDP-section-actions { flex: 1 1 100%; }
+  .AIDP-section-btn { flex: 1 1 auto; justify-content: center; }
+}

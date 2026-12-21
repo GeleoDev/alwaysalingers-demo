@@ -551,7 +551,7 @@
 
 .badge.bg-info {
   background: #1a5fc4 !important;
-  color: #ffffff;
+  color: #ffffff !important;
   font-weight: 500;
   padding: 0.4rem 0.75rem;
   border-radius: 8px;
@@ -671,3 +671,18 @@
   }
 }
 
+/* Celular: los filtros ocupan todo el ancho y "Actualizar" pasa abajo */
+@media (max-width: 575.98px) {
+  .orders-toolbar > * { flex: 1 1 100%; }
+  .orders-toolbar .btn-group > .btn { padding-left: 0.5rem; padding-right: 0.5rem; }
+}
+
+/* Celular y tablet: el detalle del pedido queda del ancho de la pantalla aunque la tabla sea más ancha */
+@media (max-width: 991.98px) {
+  .orders-table .order-details {
+    position: sticky;
+    left: 0.5rem;
+    width: calc(100vw - 4rem);
+    margin: 0.5rem;
+  }
+}

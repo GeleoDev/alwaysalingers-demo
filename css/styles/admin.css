@@ -20,6 +20,7 @@
 
 .admin-content {
   flex: 1;
+  min-width: 0;
   padding: 1.5rem 1rem 1.5rem 1.5rem;
   max-width: 100%;
 }
@@ -38,6 +39,7 @@
 
 .admin-main {
   flex: 1;
+  min-width: 0; /* las tablas anchas se desplazan adentro de su recuadro */
   padding: 1.5rem;
   max-width: 100%;
 }
@@ -207,3 +209,31 @@
   border-left: 6px solid #1a5fc4;
 }
 
+/* Celular: menos relleno lateral en los botones del panel, para que no se corte el texto */
+@media (max-width: 575.98px) {
+  .admin-main .btn:not(.btn-sm):not(.btn-icon),
+  .admin-content .btn:not(.btn-sm):not(.btn-icon) {
+    max-width: none;
+    padding-left: 0.625rem;
+    padding-right: 0.625rem;
+  }
+
+  /* Si no entran en una línea, los botones pasan a la siguiente */
+  .AC-search-actions,
+  .AEP-search-actions,
+  .AIP-search-actions,
+  .AIP-categories-header,
+  .APP-profesor-actions,
+  .ACD-module-actions-header {
+    flex-wrap: wrap;
+  }
+
+  .AC-search-actions > .btn,
+  .AEP-search-actions > .btn,
+  .AIP-search-actions > .btn,
+  .APP-profesor-actions > .btn {
+    flex: 1 0 auto;
+  }
+
+  .AIP-categories-header > .btn { flex-shrink: 0; }
+}

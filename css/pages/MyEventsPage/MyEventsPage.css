@@ -623,10 +623,24 @@ a.my-events-card-cta {
     -webkit-line-clamp: 3;
   }
 
+  /* La imagen es angosta: el cartel se acerca al borde y va sin ícono para no cortarse */
+  .my-events-card-badge {
+    top: 0.4rem;
+    left: 0.35rem;
+    right: 0.35rem;
+  }
+
   .badge-virtual,
   .badge-presencial {
+    max-width: 100%;
     font-size: 0.62rem;
     padding: 0.25rem 0.45rem;
+    letter-spacing: 0;
+  }
+
+  .my-events-card-badge i,
+  .my-events-card-badge svg {
+    display: none;
   }
 
   .my-events-card-code,

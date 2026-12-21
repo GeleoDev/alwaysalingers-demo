@@ -1411,3 +1411,11 @@
     justify-content: flex-end;
   }
 }
+
+@media (max-width: 575.98px) {
+  .ACD-actions .btn { flex: 1 0 auto; }
+  .ACD-module-header { padding: 1rem; }
+  .ACD-module-header-left,
+  .ACD-module-header-right { flex: 1 1 100%; }
+  .ACD-module-actions-header { flex-shrink: 1; }
+}

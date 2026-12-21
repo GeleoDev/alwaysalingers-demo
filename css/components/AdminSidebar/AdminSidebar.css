@@ -32,10 +32,104 @@
   background: rgba(255, 255, 255, 0.3);
 }
 
+/* Botón para abrir el menú en pantallas chicas */
+.admin-mobilebar,
+.admin-sidebar-backdrop {
+  display: none;
+}
+
 @media (max-width: 991.98px) {
-  .admin-sidebar {
-    display: none;
+  /* El contenido usa todo el ancho y el menú se abre por encima. */
+  .admin-layout,
+  .admin-page {
+    flex-direction: column;
+    align-items: stretch;
   }
+
+  .admin-layout > .admin-main,
+  .admin-page > .admin-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .admin-mobilebar {
+    display: flex;
+    align-self: stretch;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    position: sticky;
+    top: var(--navbar-height, 4.75rem);
+    z-index: 90;
+    padding: 8px 16px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5ebf3;
+  }
+
+  .admin-mobilebar__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 8px 14px;
+    border: 1.5px solid #0a2a66;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #0a2a66;
+    font-weight: 700;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+
+  .admin-mobilebar__btn[aria-expanded='true'] {
+    background: #0a2a66;
+    color: #ffffff;
+  }
+
+  .admin-mobilebar__current {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #5b6b85;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .admin-sidebar {
+    position: fixed;
+    top: var(--navbar-height, 4.75rem);
+    bottom: 0;
+    left: 0;
+    height: auto;
+    width: min(280px, 84vw);
+    z-index: 1025; /* debajo de la barra del sitio (1030) */
+    visibility: hidden;
+    transform: translateX(-100%);
+    transition: transform 0.22s ease, visibility 0.22s;
+  }
+
+  .admin-sidebar.is-open {
+    visibility: visible;
+    transform: none;
+  }
+
+  .admin-sidebar .sidebar-nav-container {
+    overscroll-behavior: contain;
+    padding-bottom: 56px;
+  }
+
+  .admin-sidebar-backdrop.is-open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 1024;
+    background: rgba(4, 18, 43, 0.5);
+  }
+}
+
+@media (max-width: 991.98px) and (prefers-reduced-motion: reduce) {
+  .admin-sidebar { transition: none; }
 }
 
 .sidebar-header {

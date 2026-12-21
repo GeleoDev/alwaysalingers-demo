@@ -3,7 +3,7 @@ import { useEffect, useState, useRef, useCallback } from '../../lib/runtime.js';
 import { useNavigate, useParams } from '../../lib/router.js';
 import { useAuth } from '../../context/AuthContext.js';
 import { useNotifications } from '../../context/NotificationContext.js';
-import { buildApiUrl, getApiBaseUrl } from '../../config/apiConfig.js';
+import { buildApiUrl, buildAssetUrl, getApiBaseUrl } from '../../config/apiConfig.js';
 
 import { log, logError, warn } from '../../utils/logger.js';
 
@@ -637,6 +637,8 @@ const ClassPlayerPage = () => {
         };
       }
     }
+    // Solo en la demo: video de muestra propio (.mp4) en lugar de YouTube o Vimeo
+    if (/\.mp4($|\?)/i.test(url)) return { embedUrl: buildAssetUrl(url), type: 'archivo', id: url };
     // Si no es una URL reconocida, devolver null
     return { embedUrl: null, type: null, id: null };
   };
@@ -680,7 +682,9 @@ const ClassPlayerPage = () => {
 
 
   return (
-    __html`<div class="class-player-page"><div class="class-player-header"><div class="class-player-header-content"><button class="btn btn-link back-button"${__on("click", () => navigate(`/my-courses/${courseId}/content`))}><i class="fas fa-arrow-left me-2"></i>Volver al Contenido</button><div class="class-breadcrumb"><span${__on("click", () => navigate('/my-courses'))}>${course?.titulo || course?.nombre}</span><i class="fas fa-chevron-right"></i><span>${currentClass.module?.nombre || 'Módulo'}</span><i class="fas fa-chevron-right"></i><span class="active">${currentClass.nombre}</span></div></div></div><div class="class-player-body"><div class="class-player-container"><div class="class-player-layout"><div class="class-player-main"><div class="class-player-video-section"><div class="video-container">${videoEmbedUrl ? (
+    __html`<div class="class-player-page"><div class="class-player-header"><div class="class-player-header-content"><button class="btn btn-link back-button"${__on("click", () => navigate(`/my-courses/${courseId}/content`))}><i class="fas fa-arrow-left me-2"></i>Volver al Contenido</button><div class="class-breadcrumb"><span${__on("click", () => navigate('/my-courses'))}>${course?.titulo || course?.nombre}</span><i class="fas fa-chevron-right"></i><span>${currentClass.module?.nombre || 'Módulo'}</span><i class="fas fa-chevron-right"></i><span class="active">${currentClass.nombre}</span></div></div></div><div class="class-player-body"><div class="class-player-container"><div class="class-player-layout"><div class="class-player-main"><div class="class-player-video-section"><div class="video-container">${videoType === 'archivo' ? (
+                    __html`<video${__attr("data-key", `video-${classId}`)}${__attr("src", videoEmbedUrl)}${__attr("poster", course?.imagen ? buildAssetUrl(course.imagen) : null)} controls playsinline preload="metadata"${__attr("title", currentClass.nombre)}${__on("ended", () => { if (!isCompletedRef.current && !markingCompleteRef.current) markCompleteNavRef.current(true); })}></video>`
+                  ) : videoEmbedUrl ? (
                     __html`<iframe${__attr("data-key", `embed-${classId}-${videoId || ''}`)}${__ref(iframeRef)}${__attr("src", videoEmbedUrl)} frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen${__attr("title", currentClass.nombre)}></iframe>`
                   ) : currentClass.linkVideo || currentClass.videoUrl ? (
                     __html`<div class="video-placeholder"><i class="fas fa-play-circle"></i><p>Video no disponible en formato embebido</p><a${__attr("href", currentClass.linkVideo || currentClass.videoUrl)} target="_blank" rel="noopener noreferrer" class="btn btn-primary mt-3"><i class="fas fa-external-link-alt me-2"></i>Ver Video Externo</a></div>`

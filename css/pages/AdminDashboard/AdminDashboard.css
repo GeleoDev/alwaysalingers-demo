@@ -829,7 +829,7 @@
 
 .AD-hero-image-wrapper {
   flex: 0 0 auto;
-  min-width: 300px;
+  min-width: min(300px, 100%);
   max-width: 500px;
   width: 100%;
 }
@@ -865,7 +865,7 @@
 
 .AD-hero-content {
   flex: 1 1 auto;
-  min-width: 250px;
+  min-width: min(250px, 100%);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1238,7 +1238,7 @@
   }
 }
 
-
-
-
-
+/* Celular: el período y los botones van uno debajo del otro */
+@media (max-width: 575.98px) {
+  .AD-controls > * { flex: 1 1 100%; }
+}

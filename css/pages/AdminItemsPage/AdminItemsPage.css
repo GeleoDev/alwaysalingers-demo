@@ -377,4 +377,9 @@
   }
 }
 
-
+@media (max-width: 575.98px) {
+  .AIP-search-content { flex-wrap: wrap; }
+  .AIP-search-input { flex: 1 1 100%; }
+  .AIP-search-actions { flex: 1 1 100%; }
+  .AIP-search-actions > * { flex: 1 1 auto; }
+}

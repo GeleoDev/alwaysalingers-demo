@@ -1,6 +1,6 @@
 /*
  * "Base de datos" de la demo: tablas en memoria, guardadas en localStorage.
- * La primera vez se cargan desde seed.json (catálogo real del sitio + personas inventadas).
+ * La primera vez se cargan desde seed.json (catálogo y personas de muestra; el kit de higiene es el producto real).
  * Todo lo que se crea o edita queda solo en este navegador.
  */
 const STORE_KEY = 'aa_demo_db_v1';
@@ -32,6 +32,8 @@ export async function loadDemoData() {
   const fresh = !(saved && saved.version === seed.version && saved.builtAt === seed.builtAt);
   db = fresh ? structuredClone(seed.db) : saved.db;
   if (fresh) shiftSaludDates(db, seed.builtAt);
+  // Si la demo se actualizó, el carrito guardado puede tener productos con nombres o imágenes que ya no existen.
+  if (fresh && saved) CART_KEYS.forEach((k) => window.localStorage.removeItem(k));
   db.__fixtures = saved && saved.fixtures ? saved.fixtures : {};
   Object.assign(fixtures, db.__fixtures);
 }

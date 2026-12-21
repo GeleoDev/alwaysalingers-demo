@@ -325,3 +325,10 @@
     min-height: 500px;
   }
 }
+
+@media (max-width: 575.98px) {
+  .nld-desc-section { padding: 1rem; }
+  .nld-desc-section .nld-title-input { min-width: 0; }
+  .nld-desc-section .btn { flex: 0 0 auto; width: auto; }
+  .nld-sections-actions .btn { flex: 1 1 100%; }
+}
